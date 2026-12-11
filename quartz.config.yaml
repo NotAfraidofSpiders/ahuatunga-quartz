@@ -1,16 +1,14 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Ahuatunga Wiki
-<<<<<<< HEAD
-=======
-  pageTitleSuffix: " | Ahuatunga Wiki"
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
+  pageTitle: Homepage
+  pageTitleSuffix: "| Ahuatunga Wiki"
   enableSPA: true
   enablePopovers: true
+  prefetch: viewport
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: notafraidofspiders.github.io/ahuatunga-quartz
+  baseUrl: https://notafraidofspiders.github.io/ahuatunga-quartz/
   ignorePatterns:
     - private
     - templates
@@ -19,36 +17,23 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-<<<<<<< HEAD
       header: Schibsted Grotesk
-=======
-      header: Volkhov
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
       lightMode:
         light: "#faf8f8"
         lightgray: "#e5e5e5"
-<<<<<<< HEAD
         gray: "#727272"
         darkgray: "#4e4e4e"
         dark: "#2b2b2b"
         secondary: "#284b63"
         tertiary: "#587971"
-=======
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#1b5039"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#fff23688"
       darkMode:
         light: "#161618"
         lightgray: "#393639"
-<<<<<<< HEAD
         gray: "#7f7f7f"
         darkgray: "#d4d4d4"
         dark: "#ebebec"
@@ -63,17 +48,6 @@ configuration:
     enableRSS: true
 plugins:
   - source: "@quartz-community/created-modified-date"
-=======
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#2f8b62"
-        secondary: "#447aa6"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
-plugins:
-  - source: github:quartz-community/created-modified-date
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     options:
       defaultDateType: modified
@@ -82,11 +56,7 @@ plugins:
         - git
         - filesystem
     order: 10
-<<<<<<< HEAD
   - source: "@quartz-community/syntax-highlighting"
-=======
-  - source: github:quartz-community/syntax-highlighting
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     options:
       theme:
@@ -94,31 +64,15 @@ plugins:
         dark: github-dark
       keepBackground: false
     order: 20
-<<<<<<< HEAD
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    order: 30
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
-=======
-  - source: github:quartz-community/obsidian-flavored-markdown
-    enabled: true
-    options:
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
-      comments: true
-      highlight: true
-      wikilinks: true
-      callouts: true
-      mermaid: true
-      parseTags: true
-<<<<<<< HEAD
-      parseBlockReferences: true
-      enableYouTubeEmbed: true
-      enableVideoEmbed: true
     order: 40
-  - source: "@quartz-community/github-flavored-markdown"
-    enabled: true
-    order: 30
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
@@ -129,32 +83,10 @@ plugins:
     enabled: true
     order: 70
   - source: "@quartz-community/latex"
-=======
-      parseArrows: true
-      parseBlockReferences: true
-      enableInHtmlEmbed: false
-      enableYouTubeEmbed: true
-      enableVideoEmbed: true
-      enableCheckbox: true
-    order: 30
-  - source: github:quartz-community/github-flavored-markdown
-    enabled: true
-    order: 40
-  - source: github:quartz-community/crawl-links
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-    order: 60
-  - source: github:quartz-community/description
-    enabled: true
-    order: 70
-  - source: github:quartz-community/latex
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     options:
       renderEngine: katex
     order: 80
-<<<<<<< HEAD
   - source: "@quartz-community/citations"
     enabled: false
     order: 85
@@ -167,50 +99,11 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: its-theme
-      mode: both
-      variation: ttrpg-dnd
+      theme: ITS Theme
+      mode: dark
+      styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
     enabled: false
-  - source: "@quartz-community/unlisted-pages"
-    enabled: true
-    options: {}
-    order: 45
-  - source: "@quartz-community/encrypted-pages"
-    enabled: true
-    options:
-      iterations: 600000
-      passwordField: password
-      unlistWhenEncrypted: false
-      outputPath: static/encryptedContentIndex.json
-  - source: "@quartz-community/stacked-pages"
-=======
-  - source: github:quartz-community/citations
-    enabled: false
-    order: 85
-  - source: github:quartz-community/hard-line-breaks
-    enabled: true
-    order: 90
-  - source: github:quartz-community/ox-hugo
-    enabled: false
-    order: 91
-  - source: github:quartz-community/roam
-    enabled: false
-    order: 92
-    options: {}
-  - source: github:quartz-community/remove-draft
-    enabled: true
-  - source: github:quartz-community/explicit-publish
-    enabled: true
-    options: {}
-  - source: github:quartz-community/stacked-pages
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
-    enabled: false
-    layout:
-      position: afterBody
-      priority: 50
-      display: all
-<<<<<<< HEAD
   - source: "@quartz-community/alias-redirects"
     enabled: true
   - source: "@quartz-community/short-permalinks"
@@ -235,64 +128,16 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
-=======
-  - source: github:quartz-community/alias-redirects
-    enabled: true
-  - source: github:quartz-community/content-index
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
-  - source: github:quartz-community/favicon
-    enabled: true
-  - source: github:quartz-community/og-image
-    enabled: true
-  - source: github:quartz-community/cname
-    enabled: true
-  - source: github:quartz-community/canvas-page
-    enabled: true
-  - source: github:quartz-community/folder-page
-    enabled: true
-    options: {}
-  - source: github:quartz-community/content-page
-    enabled: true
-  - source: github:quartz-community/tag-page
-    enabled: true
-  - source: github:quartz-community/explorer
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: left
       priority: 50
-<<<<<<< HEAD
   - source: "@quartz-community/graph"
-=======
-  - source: github:quartz-community/graph
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: right
       priority: 10
-<<<<<<< HEAD
   - source: "@quartz-community/search"
-=======
-    options:
-      localGraph:
-        drag: true
-        zoom: true
-        depth: 1
-        scale: 0.4
-        repelForce: 1
-        centerForce: 0.56
-        linkDistance: 30
-        fontSize: 0.2
-        opacityScale: 1
-        removeTags: []
-        showTags: false
-        focusOnHover: true
-        enableRadial: true
-  - source: github:quartz-community/search
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: left
@@ -300,87 +145,50 @@ plugins:
       group: toolbar
       groupOptions:
         grow: true
-<<<<<<< HEAD
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
       position: right
       priority: 50
   - source: "@quartz-community/article-title"
-=======
-  - source: github:quartz-community/backlinks
-    enabled: true
-    layout:
-      position: right
-      priority: 30
-  - source: github:quartz-community/article-title
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: beforeBody
       priority: 10
-<<<<<<< HEAD
   - source: "@quartz-community/content-meta"
-=======
-  - source: github:quartz-community/content-meta
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: beforeBody
       priority: 20
-<<<<<<< HEAD
   - source: "@quartz-community/tag-list"
-=======
-  - source: github:quartz-community/tag-list
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: false
     layout:
       position: beforeBody
       priority: 30
-<<<<<<< HEAD
   - source: "@quartz-community/page-title"
-=======
-  - source: github:quartz-community/page-title
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: left
       priority: 10
-<<<<<<< HEAD
   - source: "@quartz-community/darkmode"
-=======
-  - source: github:quartz-community/darkmode
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: left
       priority: 30
       group: toolbar
-<<<<<<< HEAD
   - source: "@quartz-community/reader-mode"
-=======
-  - source: github:quartz-community/reader-mode
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: left
       priority: 35
       group: toolbar
-<<<<<<< HEAD
   - source: "@quartz-community/breadcrumbs"
-=======
-  - source: github:quartz-community/breadcrumbs
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     layout:
       position: beforeBody
       priority: 5
       condition: not-index
-<<<<<<< HEAD
   - source: "@quartz-community/comments"
-=======
-  - source: github:quartz-community/comments
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: false
     options:
       provider: giscus
@@ -388,28 +196,18 @@ plugins:
     layout:
       position: afterBody
       priority: 10
-<<<<<<< HEAD
   - source: "@quartz-community/footer"
-=======
-  - source: github:quartz-community/footer
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     options:
       links:
         GitHub: https://github.com/jackyzha0/quartz
         Discord Community: https://discord.gg/cRFFHYye7t
-<<<<<<< HEAD
     layout:
       position: footer
       priority: 50
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
-=======
-  - source: github:quartz-community/recent-notes
-    enabled: false
-  - source: github:quartz-community/spacer
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     enabled: true
     options: {}
     order: 25
@@ -417,7 +215,6 @@ plugins:
       position: left
       priority: 25
       display: mobile-only
-<<<<<<< HEAD
   - source: "@quartz-community/bases-page"
     enabled: true
     options: {}
@@ -432,38 +229,29 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: false
-=======
-  - source: github:quartz-community/bases-page
-    enabled: true
-    options: {}
-    order: 50
-  - source: github:quartz-community/note-properties
-    enabled: true
-    options:
-      includeAll: false
-      includedProperties: "[]"
-      excludedProperties: []
-      hidePropertiesView: false
-      delimiters: ---
-      language: yaml
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35
     order: 5
     layout:
       position: beforeBody
       priority: 15
       display: all
-  - source: github:Requiae/quartz-leaflet-bases-plugin
+  - source: "@quartz-community/unlisted-pages"
+    enabled: true
+    options: {}
+    order: 45
+  - source: "@quartz-community/encrypted-pages"
     enabled: true
     options:
-      enableCopyTool: false
-<<<<<<< HEAD
-  - source: "@quartz-community/obsidian-plugin-excalidraw"
-    enabled: true
-    options:
-      enableInteraction: true
-      darkMode: auto
-      exportPadding: 20
-    order: 50
+      iterations: 600000
+      passwordField: password
+      unlistWhenEncrypted: false
+      outputPath: static/encryptedContentIndex.json
+    order: 900
+  - source: "@quartz-community/stacked-pages"
+    enabled: false
+    layout:
+      position: afterBody
+      priority: 50
+      display: all
 layout:
   groups:
     toolbar:
@@ -489,90 +277,3 @@ layout:
         right: []
     canvas: {}
     bases: {}
-=======
-  - source: github:quartz-community/obsidian-plugin-ttrpg-tools-maps
-    enabled: true
-    order: 50
-    options:
-      blockLanguage: zoommap
-      inlineBlockHeaderId: ZOOMMAP-DATA
-      maxInlineDataBytes: 0
-      defaultIconKey: pin-red
-  - source:
-      name: quartz-themes
-      repo: github:saberzero1/quartz-themes
-      subdir: plugin
-      ref: main
-    enabled: true
-    order: 50
-    options:
-      theme: its-theme.ttrpg-pathfinder
-  - source: github:quartz-community/table-of-contents
-    enabled: true
-    options:
-      maxDepth: 3
-      minEntries: 1
-      showByDefault: true
-      collapseByDefault: false
-      layout: modern
-    order: 50
-    layout:
-      position: right
-      priority: 10
-      display: all
-  - source: github:quartz-community/unlisted-pages
-    enabled: true
-    options: {}
-    order: 800
-  - source: github:quartz-community/encrypted-pages
-    enabled: true
-    options:
-      iterations: 600000
-      passwordField: password
-      unlistWhenEncrypted: false
-      outputPath: static/encryptedContentIndex.json
-    order: 900
-    layout:
-      position: body
-      priority: 100
-      display: all
-  - source: github:quartz-community/og-image
-    enabled: true
-    options:
-      colorScheme: lightMode
-      width: 1200
-      height: 630
-      excludeRoot: false
-      defaultTitle: Untitled
-      defaultDescription: No description provided
-    order: 50
-    layout:
-      groups:
-        toolbar:
-          priority: 35
-          direction: row
-          gap: 0.5rem
-      byPageType:
-        "404":
-          positions:
-            beforeBody: []
-            left: []
-            right: []
-      content: {}
-      folder:
-        exclude:
-          - reader-mode
-        positions:
-          right: []
-      tag:
-        exclude:
-          - reader-mode
-        positions:
-          right: []
-      canvas: {}
-      bases: {}
-  - source: github:quartz-community/tui
-    enabled: true
-    options: {}
-    order: 50
->>>>>>> 1bd89db92e49cf786b3999e3197415e0aa4c3e35

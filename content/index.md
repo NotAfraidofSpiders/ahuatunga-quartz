@@ -3,8 +3,8 @@ publish: true
 permalink: /index.md
 title: Homepage
 created: 2026-04-24T16:51:03.260Z
-modified: 2026-11-25T18:32:15.485Z
-published: 2026-11-25T18:32:15.485Z
+modified: 2026-12-11T20:16:52.256Z
+published: 2026-12-11T20:16:52.256Z
 tags:
   - Player-Notes
   - web-utils
@@ -15,6 +15,12 @@ tags:
 The Ahuatunga campaign setting is run using the Fifth Edition Dungeons and Dragons rules, with a few homebrew modifications. The setting itself is a single island with six elemental regions that have distinct geography, weather, creatures, and cultures. Links to commonly referenced rules and pages can be found below.
 
 This wiki serves as a guide to the campaign setting that the Ahuatungan Odyssey Campaign will take place in. Players will find access to the D\&D 5e rules as well as the homebrew additions and alterations used in the game. You'll also find information on lore, locations, characters, items, and equipment.
+
+> [!bug] Rebuilding the Back End
+> Hey Islanders! All of the plugins and tools I was using to maintain the wiki got major updates, which broke the wiki.
+> Now that lectures are done for the semester, I've had a chance to do a fresh install of everything. Hopefully things all work a lot more smoothly moving forward.
+>
+> If you encounter any bugs while you're browsing, please report them to me so that I can fix them!
 
 # Player Info
 
