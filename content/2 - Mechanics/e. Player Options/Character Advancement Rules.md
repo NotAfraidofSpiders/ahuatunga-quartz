@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Character Advancement Rules.md
 created: 2025-12-22T16:36:56.107Z
-modified: 2026-04-23T01:45:14.173Z
-published: 2026-04-23T01:45:14.173Z
+modified: 2026-11-09T04:13:04.724Z
+published: 2026-11-09T04:13:04.724Z
 tags:
   - Rules
 ---
@@ -66,7 +66,7 @@ To qualify for a new class, you must meet the ability score prerequisites for bo
 | [[Cleric]]    | [[Ability Scores#Wisdom\|Wisdom]] 13                                                   |
 | [[Druid]]     | [[Ability Scores#Wisdom\|Wisdom]] 13                                                   |
 | [[Fighter]]   | [[Ability Scores#Strength\|Strength]] 13 or [[Ability Scores#Dexterity\|Dexterity]] 13 |
-| [[Monk]]      | [[Ability Scores#Dexterity\|Dexterity]] 13 and [[Ability Scores#Wisdom\|Wisdom]] 13    |
+| [[Monk (5e 2014)]]      | [[Ability Scores#Dexterity\|Dexterity]] 13 and [[Ability Scores#Wisdom\|Wisdom]] 13    |
 | [[Paladin]]   | [[Ability Scores#Strength\|Strength]] 13 and [[Ability Scores#Charisma\|Charisma]] 13  |
 | [[Ranger]]    | [[Ability Scores#Dexterity\|Dexterity]] 13 and [[Ability Scores#Wisdom\|Wisdom]] 13    |
 | [[Rogue]]     | [[Ability Scores#Dexterity\|Dexterity]] 13                                             |
@@ -100,7 +100,7 @@ When you gain your first level in a class other than your initial class, you gai
 | [[Cleric]]    | Light armor, medium armor, shields                                                                         |
 | [[Druid]]     | Light armor, medium armor, shields (druids will not wear armor or use shields made of metal)               |
 | [[Fighter]]   | Light armor, medium armor, shields, simple weapons, martial weapons                                        |
-| [[Monk]]      | Simple weapons, shortswords                                                                                |
+| [[Monk (5e 2014)]]      | Simple weapons, shortswords                                                                                |
 | [[Paladin]]   | Light armor, medium armor, shields, simple weapons, martial weapons                                        |
 | [[Ranger]]    | Light armor, medium armor, shields, simple weapons, martial weapons, one skill from the class’s skill list |
 | [[Rogue]]     | Light armor, one skill from the class’s skill list, thieves’ tools                                         |

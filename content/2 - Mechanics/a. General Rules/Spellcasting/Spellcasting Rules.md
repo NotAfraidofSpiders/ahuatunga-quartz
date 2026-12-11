@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/a. General Rules/Spellcasting/Spellcasting Rules.md
 created: 2025-12-15T20:52:39.840Z
-modified: 2026-09-07T22:07:32.856Z
-published: 2026-09-07T22:07:32.856Z
+modified: 2026-11-09T04:13:04.711Z
+published: 2026-11-09T04:13:04.711Z
 tags:
   - Rules
 ---
@@ -40,7 +40,7 @@ When a character casts a spell, he or she expends a slot of that spell’s level
 
 Finishing a long rest restores any expended spell slots.
 
-Some characters and monsters have special abilities that let them cast spells without using spell slots. For example, a [[Monk|monk]] who follows the [[Way of the Four Elements]], a [[Warlock|warlock]] who chooses certain eldritch invocations, and a pit fiend from the Nine Hells can all cast spells in such a way.
+Some characters and monsters have special abilities that let them cast spells without using spell slots. For example, a [[Monk (5e 2014)|monk]] who follows the [[Way of the Four Elements]], a [[Warlock|warlock]] who chooses certain eldritch invocations, and a pit fiend from the Nine Hells can all cast spells in such a way.
 
 ## Casting a Spell at a Higher Level
 

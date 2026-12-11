@@ -3,8 +3,8 @@ publish: true
 permalink: /index.md
 title: Homepage
 created: 2026-04-24T16:51:03.260Z
-modified: 2026-11-08T21:26:49.215Z
-published: 2026-11-08T21:26:49.215Z
+modified: 2026-11-25T18:32:15.485Z
+published: 2026-11-25T18:32:15.485Z
 tags:
   - Player-Notes
   - web-utils
@@ -20,11 +20,12 @@ This wiki serves as a guide to the campaign setting that the Ahuatungan Odyssey 
 
 > [!tip] Recent Sessions
 >
-> - [[Ep. 3 - The Curious Case of the Bone Hole]]
-> - [[Ep. 4 - Discovering the Bone Zone]]
-> - [[Ep. 5 - Some Lore with Wethenor]]
-> - [[Ep. 6 - Enough Space]]
-> - [[Ep. 7 - Wethenor Not to Fight]]
+> - [[Ep. 14 - Frantic Ferry Ride]]
+> - [[Ep. 13 - Strange Rot]]
+> - [[Ep. 12 - The Kid's Not Alright]]
+> - [[Ep. 11 - The Kid's Not Alright]]
+> - [[Ep. 10 - Not Quite a Bed and Breakfast]]
+> - [[Ep. 9 - The Dark Alignment]]
 
 ## Commonly Used Rules
 
@@ -48,17 +49,15 @@ For your convenience, below are links to some of the most commonly referenced ru
 >   - [[Hauiwi]]
 >   - [[Waiiwi]]
 > - [[Class Index|Classes]]
->   - [[Bard]]
->     - [[College of Creation]]
 >   - [[Blood Hunter]]
 >   - [[Fighter]]
 >     - [[Psi Warrior]]
->   - [[Monk]]
->     - [[Way of Shadow]]
+>   - [[Monk (5.5e 2024)]]
+>     - [[Warrior of Shadow (5.5e 2024)]]
 >   - [[Wizard]]
 >     - [[School of Lore Mastery]]
 >   - [[Sorcerer]]
->     - [[Wild Magic Origin]]
+>     - [[Aberrant Mind Origin]]
 > - [[Feats]]
 
 ## Basic Lore
@@ -70,19 +69,3 @@ For your convenience, below are links to some of the most commonly referenced ru
 > - [[Calendar]]
 > - [[Island of Ahuatunga|The Island]]
 > - [[Hipoki Overview]]
-
-# Wiki Development
-
-> [!question] Testing Hidden and Password Protected Pages
-> I'm playing around with a few plugins that may enable me to add unlisted (you must copy and paste or click directly on a link) and password protected pages to the wiki. These plugins have been on my radar since the begining and would ultimately make it possible for me to give you each personal pages for notes on mechanics and lore that are character specific and/or secret. While there is little need for these right now, it would allow me to build tailored reference pages for your characters so that you can quickly access any relevant rules at a glance, as well as lock lore pages behind visiting in-world locations such as temples, monastaries, and libraries.
->
-> I'm going to place some links below to some test pages. I've had bad luck with the plugins working as intended before, so if you're feeling curious I would appreciate you testing them out and reporting back to me.
-
-> [!danger] Test Links
-> **Unlisted Page:** [[Unlisted Page Test]]
->
-> - This page should be invisible on the wiki except for the link above
->
-> **Encrypted Page:** [[Encrypted Page Test]]
->
-> - This page should also be invisible, but it will require a password to access too

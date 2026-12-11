@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 1 - The Adventure Begins.md
 created: 2026-07-10T21:16:08.664Z
-modified: 2026-07-15T16:20:01.009Z
-published: 2026-07-15T16:20:01.009Z
+modified: 2026-11-09T00:43:42.323Z
+published: 2026-11-09T00:43:42.323Z
 tags:
   - Player-Notes
 ---

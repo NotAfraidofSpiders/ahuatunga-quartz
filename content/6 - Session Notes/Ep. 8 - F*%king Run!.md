@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 8 - F*%king Run!.md
 created: 2026-09-02T13:42:14.648Z
-modified: 2026-11-08T21:33:22.353Z
-published: 2026-11-08T21:33:22.353Z
+modified: 2026-11-10T01:00:57.703Z
+published: 2026-11-10T01:00:57.703Z
 tags:
   - Player-Notes
 ---
@@ -61,4 +61,4 @@ The party made it far enough to set camp and get some much needed rest. As the p
 
 ---
 
-[[ |<<Prev. Ep.]] | [[Ep. 9 - The Dark Alignment| Next Ep. >>]]
+[[Ep. 7 - Wethenor Not to Fight|<<Prev. Ep.]] | [[Ep. 9 - The Dark Alignment| Next Ep. >>]]

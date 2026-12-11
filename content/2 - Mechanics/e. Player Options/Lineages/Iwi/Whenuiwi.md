@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Lineages/Iwi/Whenuiwi.md
 created: 2025-09-22T00:25:18.897Z
-modified: 2026-04-27T19:41:35.557Z
-published: 2026-04-27T19:41:35.557Z
+modified: 2026-11-13T15:08:02.637Z
+published: 2026-11-13T15:08:02.637Z
 tags:
   - PlayerOption
   - lineage
@@ -16,7 +16,7 @@ _Connected to the element of earth, [[Iwi Lineage|whenuiwi]] claim the caverns o
 You have [[Environment Rules#Darkvision|darkvision]] to a range of 60 feet. Additionally, you gain one of the following benefits:
 
 - You gain a 15 ft. [[Monster Rules#Burrow|burrow]] speed which leaves a tunnel behind you.  ^fcc5f6
-- You ignore [[Movement Rules#Difficult Terrain|difficult terrain]] made of earth or stone and you can use an [[Combat Rules#Your Turn|action]] while wielding a tool such as a pickax to clear a path large enough for a [[Combat Rules#Size Category Table|medium creature]] through up to 5 ft. of solid stone.
+- You ignore [[Movement Rules#Difficult Terrain|difficult terrain]] made of earth or stone and you can use an [[Combat Rules#Your Turn|action]] while wielding a tool such as a pickaxe to clear a path large enough for a [[Combat Rules#Size Category Table|medium creature]] through up to 5 ft. of solid stone.
 
 ## Terran Vigil
 

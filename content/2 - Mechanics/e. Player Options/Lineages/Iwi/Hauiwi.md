@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Lineages/Iwi/Hauiwi.md
 created: 2025-09-22T00:25:18.762Z
-modified: 2026-04-27T19:04:30.243Z
-published: 2026-04-27T19:04:30.243Z
+modified: 2026-11-13T15:03:12.506Z
+published: 2026-11-13T15:03:12.506Z
 tags:
   - PlayerOption
   - lineage

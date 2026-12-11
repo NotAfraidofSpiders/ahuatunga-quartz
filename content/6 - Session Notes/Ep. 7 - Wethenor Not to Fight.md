@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 7 - Wethenor Not to Fight.md
 created: 2026-09-02T13:40:01.200Z
-modified: 2026-11-08T16:18:00.372Z
-published: 2026-11-08T16:18:00.372Z
+modified: 2026-11-09T00:43:05.839Z
+published: 2026-11-09T00:43:05.839Z
 tags:
   - Player-Notes
 ---

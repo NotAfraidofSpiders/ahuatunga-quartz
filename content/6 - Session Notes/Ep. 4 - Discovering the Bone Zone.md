@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 4 - Discovering the Bone Zone.md
 created: 2026-07-10T22:57:18.870Z
-modified: 2026-07-15T16:19:46.356Z
-published: 2026-07-15T16:19:46.356Z
+modified: 2026-11-09T00:43:20.043Z
+published: 2026-11-09T00:43:20.043Z
 tags:
   - Player-Notes
 ---

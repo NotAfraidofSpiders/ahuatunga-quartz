@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/c. Items/Equipment/Adventuring Gear.md
 created: 2025-12-28T23:14:26.968Z
-modified: 2026-07-11T01:22:13.144Z
-published: 2026-07-11T01:22:13.144Z
+modified: 2026-11-09T00:19:00.218Z
+published: 2026-11-09T00:19:00.218Z
 tags:
   - Item
 ---
@@ -230,11 +230,11 @@ A lamp casts [[Environment Rules#Bright Light|bright light]] in a 15-foot radius
 
 ## Lantern, Bullseye
 
-A bullseye lantern casts [[Environment Rules#Bright Light|bright light]] in a 60-foot [[Spellcasting Rules#Cone|cone]] and [[Environment Rules#Dim Light|dim light]] for an additional 60 feet. Once lit, it burns for 6 hours on a [[Adventuring Gear#Container Capacity|flask]] (1 pint) of [[Adventuring Gear#Oil|oil]].
+A bullseye lantern casts [[Environment Rules#Bright Light|bright light]] in a 60-foot [[Spellcasting Rules#Cone|cone]] and [[Environment Rules#Dim Light|dim light]] for an additional 60 feet. Once lit, it burns for 6 hours on a [[Adventuring Gear#Container Capacity|flask]] (1 pint) of [[Adventuring Gear#Oil|oil]]. ^eb00e0
 
 ## Lantern, Hooded
 
-A hooded lantern casts [[Environment Rules#Bright Light|bright light]] in a 30-foot radius and [[Environment Rules#Dim Light|dim light]] for an additional 30 feet. Once lit, it burns for 6 hours on a [[Adventuring Gear#Container Capacity|flask]] (1 pint) of [[Adventuring Gear#Oil|oil]]. As an [[Combat Rules#Your Turn|action]], you can lower the hood, reducing the light to dim light in a 5-foot radius.
+A hooded lantern casts [[Environment Rules#Bright Light|bright light]] in a 30-foot radius and [[Environment Rules#Dim Light|dim light]] for an additional 30 feet. Once lit, it burns for 6 hours on a [[Adventuring Gear#Container Capacity|flask]] (1 pint) of [[Adventuring Gear#Oil|oil]]. As an [[Combat Rules#Your Turn|action]], you can lower the hood, reducing the light to dim light in a 5-foot radius. ^772990
 
 ## Lock
 
@@ -306,7 +306,7 @@ This small container holds flint, fire steel, and tinder (usually dry cloth soak
 
 ## Torch
 
-A torch burns for 1 hour, providing [[Environment Rules#Bright Light|bright light]] in a 20-foot radius and [[Environment Rules#Dim Light|dim light]] for an additional 20 feet. If you make a [[Combat Rules#Melee Attacks|melee attack]] with a burning torch and hit, it deals 1 fire damage.
+A torch burns for 1 hour, providing [[Environment Rules#Bright Light|bright light]] in a 20-foot radius and [[Environment Rules#Dim Light|dim light]] for an additional 20 feet. If you make a [[Combat Rules#Melee Attacks|melee attack]] with a burning torch and hit, it deals 1 fire damage. ^c1cdf0
 
 # Container Capacity
 

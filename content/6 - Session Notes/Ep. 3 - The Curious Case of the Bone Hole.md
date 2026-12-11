@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 3 - The Curious Case of the Bone Hole.md
 created: 2026-07-10T22:55:58.502Z
-modified: 2026-07-15T16:19:53.666Z
-published: 2026-07-15T16:19:53.666Z
+modified: 2026-11-09T00:43:24.822Z
+published: 2026-11-09T00:43:24.822Z
 tags:
   - Player-Notes
 ---

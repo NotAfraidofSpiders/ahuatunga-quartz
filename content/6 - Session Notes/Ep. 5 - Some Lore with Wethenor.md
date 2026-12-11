@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 5 - Some Lore with Wethenor.md
 created: 2026-07-10T22:57:37.035Z
-modified: 2026-11-01T03:06:15.685Z
-published: 2026-11-01T03:06:15.685Z
+modified: 2026-11-09T00:43:14.998Z
+published: 2026-11-09T00:43:14.998Z
 tags:
   - Player-Notes
 ---

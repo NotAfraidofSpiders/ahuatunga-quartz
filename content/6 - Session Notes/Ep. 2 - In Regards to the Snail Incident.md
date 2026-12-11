@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 2 - In Regards to the Snail Incident.md
 created: 2026-07-10T22:55:17.025Z
-modified: 2026-07-15T16:19:57.191Z
-published: 2026-07-15T16:19:57.191Z
+modified: 2026-11-09T00:43:33.017Z
+published: 2026-11-09T00:43:33.017Z
 tags:
   - Player-Notes
 ---

@@ -2,8 +2,8 @@
 publish: true
 permalink: /6 - Session Notes/Ep. 6 - Enough Space.md
 created: 2026-07-15T20:13:58.373Z
-modified: 2026-11-08T21:26:49.205Z
-published: 2026-11-08T21:26:49.205Z
+modified: 2026-11-09T00:43:10.370Z
+published: 2026-11-09T00:43:10.370Z
 tags:
   - Player-Notes
 ---

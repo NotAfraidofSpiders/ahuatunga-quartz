@@ -1,9 +1,11 @@
 ---
 publish: true
 permalink: /2 - Mechanics/c. Items/Mounts and Vehicles.md
+aliases:
+  - Mounts and Vehicles
 created: 2025-12-28T23:31:17.796Z
-modified: 2026-07-11T16:17:47.538Z
-published: 2026-07-11T16:17:47.538Z
+modified: 2026-11-17T00:46:37.511Z
+published: 2026-11-17T00:46:37.511Z
 tags:
   - Item
 ---

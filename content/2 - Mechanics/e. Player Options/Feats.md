@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Feats.md
 created: 2025-12-29T18:15:38.284Z
-modified: 2026-07-10T21:14:22.446Z
-published: 2026-07-10T21:14:22.446Z
+modified: 2026-12-07T12:51:39.087Z
+published: 2026-12-07T12:51:39.087Z
 tags:
   - PlayerOption
   - Rules

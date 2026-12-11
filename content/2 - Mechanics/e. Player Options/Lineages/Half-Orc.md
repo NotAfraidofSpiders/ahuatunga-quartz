@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Lineages/Half-Orc.md
 created: 2026-05-03T04:24:12.510Z
-modified: 2026-05-03T09:14:56.300Z
-published: 2026-05-03T09:14:56.300Z
+modified: 2026-11-30T14:15:39.763Z
+published: 2026-11-30T14:15:39.763Z
 tags:
   - PlayerOption
   - lineage
@@ -13,7 +13,7 @@ tags:
 
 - Your [[Ability Scores#Strength|Strength]] score increases by 2, and your [[Ability Scores#Constitution|Constitution]] score increases by 1.
 
-_**Optional Alternative.**_
+_**Homebrew Alternative.**_
 
 - You may instead choose to increase any ability score by 2 and any other ability score by 1.
 
