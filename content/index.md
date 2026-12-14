@@ -3,8 +3,8 @@ publish: true
 permalink: /index.md
 title: Homepage
 created: 2026-04-24T16:51:03.260Z
-modified: 2026-12-11T20:16:52.256Z
-published: 2026-12-11T20:16:52.256Z
+modified: 2026-12-14T15:17:33.834Z
+published: 2026-12-14T15:17:33.834Z
 tags:
   - Player-Notes
   - web-utils
@@ -21,6 +21,7 @@ This wiki serves as a guide to the campaign setting that the Ahuatungan Odyssey 
 > Now that lectures are done for the semester, I've had a chance to do a fresh install of everything. Hopefully things all work a lot more smoothly moving forward.
 >
 > If you encounter any bugs while you're browsing, please report them to me so that I can fix them!
+> test
 
 # Player Info
 
@@ -29,7 +30,7 @@ This wiki serves as a guide to the campaign setting that the Ahuatungan Odyssey 
 > - [[Ep. 14 - Frantic Ferry Ride]]
 > - [[Ep. 13 - Strange Rot]]
 > - [[Ep. 12 - The Kid's Not Alright]]
-> - [[Ep. 11 - The Kid's Not Alright]]
+> - [[Ep. 11 - Taking Inventory]]
 > - [[Ep. 10 - Not Quite a Bed and Breakfast]]
 > - [[Ep. 9 - The Dark Alignment]]
 
