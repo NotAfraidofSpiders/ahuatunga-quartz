@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Spellcasting/Spells.md
+permalink: /2 - Mechanics/a. General Rules/Spellcasting/Spells
 created: 2025-09-22T00:24:55.683Z
 modified: 2026-09-02T15:23:47.441Z
 published: 2026-09-02T15:23:47.441Z
@@ -10,12 +10,9 @@ tags:
 ---
 
 # Spells
-
 ## Cantrips
-
 ### Acid Splash
-
-_Conjuration Cantrip_
+*Conjuration Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -27,12 +24,10 @@ _Conjuration Cantrip_
 You hurl a bubble of acid. Choose one creature you can see within range, or choose two creatures you can see within range that are within 5 feet of each other. A target must succeed on a Dexterity saving throw or take 1d6 acid damage.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Blade Ward
-
-_Abjuration Cantrip_
+*Abjuration Cantrip*
 
 | Castin Info  |          |
 | ------------ | -------- |
@@ -43,8 +38,7 @@ _Abjuration Cantrip_
 You extend your hand and trace a sigil of warding in the air. Until the end of your next turn, you have resistance against bludgeoning, piercing, and slashing damage dealt by weapon attacks.
 
 ### Booming Blade
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |                                          |
 | ------------ | ---------------------------------------- |
@@ -56,12 +50,10 @@ _Evocation Cantrip_
 You brandish the weapon used in the spell’s casting and make a melee attack with it against one creature within 5 feet of you. On a hit, the target suffers the weapon attack’s normal effects and then becomes sheathed in booming energy until the start of your next turn. If the target willingly moves 5 feet or more before then, the target takes 1d8 thunder damage, and the spell ends.
 
 ---
-
 **_At Higher Levels._** At 5th level, the melee attack deals an extra 1d8 thunder damage to the target on a hit, and the damage the target takes for moving increases to 2d8. Both damage rolls increase by 1d8 at 11th level (2d8 and 3d8) and again at 17th level (3d8 and 4d8).
 
 ### Chill Touch
-
-_Necromancy Cantrip_
+*Necromancy Cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -73,12 +65,10 @@ _Necromancy Cantrip_
 You create a ghostly, skeletal hand in the space of a creature within range. Make a ranged spell attack against the creature to assail it with the chill of the grave. On a hit, the target takes 1d8 necrotic damage, and it can’t regain hit points until the start of your next turn. Until then, the hand clings to the target. If you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Control Flames
-
-_Transmutation Cantrip_
+*Transmutation Cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -88,7 +78,6 @@ _Transmutation Cantrip_
 | [[Spellcasting Rules#Duration\|Duration]]         | Instantaneous or 1 hour              |
 
 You choose non-magical flame that you can see within range and that fits within a 5-foot cube. You affect it in one of the following ways:
-
 - You instantaneously expand the flame 5 feet in one direction, provided that wood or other fuel is present in the new location.
 - You instantaneously extinguish the flames within the cube.
 - You double or halve the area of [[Environment Rules#Bright Light|bright light]] and [[Environment Rules#Dim Light|dim light]] cast by the flame, change its color, or both. The change lasts for 1 hour.
@@ -97,8 +86,7 @@ You choose non-magical flame that you can see within range and that fits within 
 If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.
 
 ### Create Bonfire
-
-_Conjuration Cantrip_
+*Conjuration Cantrip*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -110,12 +98,10 @@ You create a bonfire on ground that you can see within range. Until the spell en
 throw when it enters the bonfire’s space for the first time on a turn or ends its turn there.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Dancing Lights
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |                                                          |
 | ------------ | -------------------------------------------------------- |
@@ -129,8 +115,7 @@ You create up to four torch-sized lights within range, making them appear as tor
 As a bonus action on your turn, you can move the lights up to 60 feet to a new spot within range. A light must be within 20 feet of another light created by this spell, and a light winks out if it exceeds the spell’s range.
 
 ### Decompose (HB)
-
-_Necromancy Cantrip_  **Source: [Critical Role](https://twitter.com/matthewmercer/status/1027797251484078080?lang=en)**
+*Necromancy Cantrip*  **Source: [Critical Role](https://twitter.com/matthewmercer/status/1027797251484078080?lang=en)** 
 
 | Casting  Info |          |
 | ------------- | -------- |
@@ -142,8 +127,7 @@ _Necromancy Cantrip_  **Source: [Critical Role](https://twitter.com/matthewmerce
 You reach out and touch the corpse of a creature. Over the next minute, the corpse begins to rapidly decompose, sprouting fungus and moss as it begins to degrade into compost and mulch. An odd-colored flower or two may also spring from the corpse in this time. Applicable requirements for resurrection are unaffected by this decomposition.
 
 ### Druidcraft
-
-_Transmutation Cantrip_
+*Transmutation Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -160,8 +144,7 @@ Whispering to the spirits of nature, you create one of the following effects wit
 - You instantly light or snuff out a candle, a torch, or a small campfire.
 
 ### Eldritch Blast
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -173,12 +156,10 @@ _Evocation cantrip_
 A beam of crackling energy streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 force damage.
 
 ---
-
 **_At Higher Levels._** The spell creates more than one beam when you reach higher levels: two beams at 5th level, three beams at 11th level, and four beams at 17th level. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
 
 ### Encode Thoughts
-
-_Enchantment Cantrip_
+*Enchantment Cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -194,8 +175,7 @@ If you cast this spell while concentrating on a spell or an ability that allows 
 Casting this spell while holding a thought strand allows you to instantly receive whatever memory, idea, or message the thought strand contains. (Casting _detect thoughts_ on the strand has the same effect.)
 
 ### Firebolt
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -207,12 +187,10 @@ _Evocation Cantrip_
 You hurl a mote of fire at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 fire damage. A flammable object hit by this spell ignites if it isn’t being worn or carried.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).
 
 ### Friends
-
-_Enchantment cantrip_
+*Enchantment cantrip*
 
 | Casting Info |                                                                           |
 | ------------ | ------------------------------------------------------------------------- |
@@ -224,8 +202,7 @@ _Enchantment cantrip_
 For the duration, you have advantage on all Charisma checks directed at one creature of your choice that isn't hostile toward you. When the spell ends, the creature realizes that you used magic to influence its mood and becomes hostile toward you. A creature prone to violence might attack you. Another creature might seek retribution in other ways (at the DM's discretion), depending on the nature of your interaction with it.
 
 ### Frostbite
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -237,12 +214,10 @@ _Evocation cantrip_
 You cause numbing frost to form on one creature that you can see within range. The target must make a Constitution saving throw. On a failed save, the target takes 1d6 cold damage, and it has [[Ability Scores#Advantage and Disadvantage|disadvantage]] on the next weapon attack roll it makes before the end of its next turn.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Green-Flame Blade
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |                                           |
 | ------------ | ----------------------------------------- |
@@ -254,12 +229,10 @@ _Evocation Cantrip_
 You brandish the weapon used in the spell’s casting and make a melee attack with it against one creature within 5 feet of you. On a hit, the target suffers the weapon attack’s normal effects, and you can cause green fire to leap from the target to a different creature of your choice that you can see within 5 feet of it. The second creature takes fire damage equal to your spellcasting ability modifier.
 
 ---
-
 **_At Higher Levels._** At 5th level, the melee attack deals an extra 1d8 fire damage to the target on a hit, and the fire damage to the second creature increases to 1d8 + your spellcasting ability modifier. Both damage rolls increase by 1d8 at 11th level (2d8 and 2d8) and 17th level (3d8 and 3d8).
 
 ### Guidance
-
-_Divination Cantrip_
+*Divination Cantrip*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -271,8 +244,7 @@ _Divination Cantrip_
 You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends.
 
 ### Gust
-
-_Transmutation Cantrip_
+*Transmutation Cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -282,14 +254,12 @@ _Transmutation Cantrip_
 | [[Spellcasting Rules#Duration\|Duration]]         | Instantaneous                        |
 
 You seize the air and compel it to create one of the following effects at a point you can see within range:
-
 - One [[Combat Rules#Size Category Table|Medium or smaller]] creature that you choose must succeed on a Strength saving throw or be pushed up to 5 feet away from you.
 - You create a small blast of air capable of moving one object that is neither held nor carried and that weighs no more than 5 pounds. The object is pushed up to 10 feet away from you. It isn’t pushed with enough force to cause damage.
 - You create a harmless sensory affect using air, such as causing leaves to rustle, wind to slam shutters shut, or your clothing to ripple in a breeze.
 
 ### Hand of Radiance (UA)
-
-_Evocation Cantrip_ **Source: Unearthed Arcana 36 - Starter Spells**
+*Evocation Cantrip* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -301,12 +271,10 @@ _Evocation Cantrip_ **Source: Unearthed Arcana 36 - Starter Spells**
 You raise your hand, and burning radiance erupts from it. Each creature of your choice that you can see within 5 feet of you must succeed on a Constitution saving throw or take 1d6 radiant damage.
 
 ---
-
 **_At Higher Levels:_** The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Infestation
-
-_Conjuration Cantrip_
+*Conjuration Cantrip*
 
 | Casting Info |                         |
 | ------------ | ----------------------- |
@@ -318,12 +286,10 @@ _Conjuration Cantrip_
 You cause a cloud of mites, fleas, and other parasites to appear momentarily on one creature you can see within range. The target must succeed on a Constitution saving throw, or it takes 1d6 poison damage and moves 5 feet in a random direction if it can move and its speed is at least 5 feet. Roll a d4 for the direction: 1, north; 2, south; 3, east; or 4, west. This movement doesn’t provoke opportunity attacks, and if the direction rolled is blocked, the target doesn't move.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Light
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |                                         |
 | ------------ | --------------------------------------- |
@@ -337,8 +303,7 @@ You touch one object that is no larger than 10 feet in any dimension. Until the 
 If you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell.
 
 ### Lightning Lure
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -350,12 +315,10 @@ _Evocation cantrip_
 You create a lash of lightning energy that strikes at one creature of your choice that you can see within 15 feet of you. The target must succeed on a Strength saving throw or be pulled up to 10 feet in a straight line toward you and then take 1d8 lightning damage if it is within 5 feet of you.
 
 ---
-
 **_At Higher Levels._** This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Mage Hand
-
-_Conjuration cantrip_
+*Conjuration cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -371,8 +334,7 @@ You can use your action to control the hand. You can use the hand to manipulate 
 The hand can’t attack, activate magical items, or carry more than 10 pounds.
 
 ### Magic Stone
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info                                      |                                                |
 | ------------------------------------------------- | ---------------------------------------------- |
@@ -386,8 +348,7 @@ You touch one to three pebbles and imbue them with magic. You or someone else ca
 If you cast this spell again, the spell ends early on any pebbles still affected by it.
 
 ### Mending
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Time |                          |
 | ------------ | ------------------------ |
@@ -401,8 +362,7 @@ This spell repairs a single break or tear in an object you touch, such as a brok
 This spell can physically repair a magic item or construct, but the spell can’t restore magic to such an object.
 
 ### Message
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info |                                        |
 | ------------ | -------------------------------------- |
@@ -416,8 +376,7 @@ You point your finger toward a creature within range and whisper a message. The 
 You can cast this spell through solid objects if you are familiar with the target and know it is beyond the barrier. Magical silence, 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood blocks the spell. The spell doesn’t have to follow a straight line and can travel freely around corners or through openings.
 
 ### Mind Sliver
-
-_Enchantment cantrip_
+*Enchantment cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -429,12 +388,10 @@ _Enchantment cantrip_
 You drive a disorienting spike of psychic energy into the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d6 when you reach certain levels: 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Minor Illusion
-
-_Illusion cantrip_
+*Illusion cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -452,8 +409,7 @@ If you create an image of an object—such as a chair, muddy footprints, or a sm
 If a creature uses its action to examine the sound or image, the creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.
 
 ### Mold Earth
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -471,8 +427,7 @@ You choose a portion of dirt or stone that you can see within range and that fit
 If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.
 
 ### On/Off (UA)
-
-_Transmutation cantrip (technomagic)_ **Source: Unearthed Arcana 7 - Modern Magic**
+*Transmutation cantrip (technomagic)* **Source: Unearthed Arcana 7 - Modern Magic**
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -484,8 +439,7 @@ _Transmutation cantrip (technomagic)_ **Source: Unearthed Arcana 7 - Modern Magi
 This cantrip allows you to activate or deactivate any electronic device within range, as long as the device has a clearly defined on or off function that can be easily accessed from the outside of the device. Any device that requires a software-based shutdown sequence to activate or deactivate cannot be affected by On/Off.
 
 ### Poison Spray
-
-_Conjuration cantrip_
+*Conjuration cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -497,12 +451,10 @@ _Conjuration cantrip_
 You extend your hand toward a creature you can see within range and project a puff of noxious gas from your palm. The creature must succeed on a Constitution saving throw or take 1d12 poison damage.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d12 when you reach 5th level (2d12), 11th level (3d12), and 17th level (4d12).
 
 ### Prestidigitation
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info |              |
 | ------------ | ------------ |
@@ -523,8 +475,7 @@ This spell is a minor magical trick that novice spellcasters use for practice. Y
 If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.
 
 ### Primal Savagery
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -536,12 +487,10 @@ _Transmutation cantrip_
 You channel primal magic to cause your teeth or fingernails to sharpen, ready to deliver a corrosive attack. Make a melee spell attack against one creature within 5 feet of you. On a hit, the target takes 1d10 acid damage. After you make the attack, your teeth or fingernails return to normal.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).
 
 ### Produce Flame
-
-_Conjuration cantrip_
+*Conjuration cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -555,12 +504,10 @@ A flickering flame appears in your hand. The flame remains there for the duratio
 You can also attack with the flame, although doing so ends the spell. When you cast this spell, or as an action on a later turn, you can hurl the flame at a creature within 30 feet of you. Make a ranged spell attack. On a hit, the target takes 1d8 fire damage.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Ray of Frost
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -572,12 +519,10 @@ _Evocation cantrip_
 A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its [[Movement Rules#Speed|speed]] is reduced by 10 feet until the start of your next turn.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Resistance
-
-_Abjuration cantrip_
+*Abjuration cantrip*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -589,8 +534,7 @@ _Abjuration cantrip_
 You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one saving throw of its choice. It can roll the die before or after the saving throw. The spell then ends.
 
 ### Sacred Flame
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -602,12 +546,10 @@ _Evocation cantrip_
 Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Sapping Sting
-
-_Necromancy cantrip_
+*Necromancy cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -619,12 +561,10 @@ _Necromancy cantrip_
 You sap the vitality of one creature you can see in range. The target must succeed on a Constitution saving throw or take 1d4 necrotic damage and fall prone.
 
 ---
-
 **_At Higher Levels._** This spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).
 
 ### Shape Water
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -643,8 +583,7 @@ You choose an area of water that you can see within range and that fits within a
 If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.
 
 ### Shillelagh
-
-_Transmutation cantrip_
+*Transmutation cantrip*
 
 | Casting Info |                                                                  |
 | ------------ | ---------------------------------------------------------------- |
@@ -655,8 +594,7 @@ _Transmutation cantrip_
 The wood of a club or quarterstaff you are holding is imbued with nature’s power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon’s damage die becomes a d8. The weapon also becomes magical, if it isn’t already. The spell ends if you cast it again or if you let go of the weapon.
 
 ### Shocking Grasp
-
-_Evocation cantrip_
+*Evocation cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -668,12 +606,10 @@ _Evocation cantrip_
 Lightning springs from your hand to deliver a shock to a creature you try to touch. Make a melee spell attack against the target. You have advantage on the attack roll if the target is wearing armor made of metal. On a hit, the target takes 1d8 lightning damage, and it can’t take [[Combat Rules#Reactions|reactions]] until the start of its next turn.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).
 
 ### Spare the Dying
-
-_Necromancy Cantrip_
+*Necromancy Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -685,8 +621,7 @@ _Necromancy Cantrip_
 You touch a living creature that has 0 hit points. The creature becomes stable. This spell has no effect on undead or constructs.
 
 ### Sword Burst
-
-_Conjuration Cantrip_
+*Conjuration Cantrip*
 
 | Casting Info |                      |
 | ------------ | -------------------- |
@@ -698,12 +633,10 @@ _Conjuration Cantrip_
 You create a momentary circle of spectral blades that sweep around you. All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage.
 
 ---
-
 **_At Higher Levels._** This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Thaumaturgy
-
-_Transmutation Cantrip_
+*Transmutation Cantrip*
 
 | Casting Info |                |
 | ------------ | -------------- |
@@ -713,18 +646,16 @@ _Transmutation Cantrip_
 | Duration     | Up to 1 minute |
 
 You manifest a minor wonder, a sign of supernatural power, within range. You create one of the following magical effects within range:
-
 - Your voice booms up to three times as loud as normal for 1 minute.
 - You cause flames to flicker, brighten, dim, or change color for 1 minute.
 - You cause harmless tremors in the ground for 1 minute.
 - You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.
 - You instantaneously cause an unlocked door or window to fly open or slam shut.
 - You alter the appearance of your eyes for 1 minute.
-  If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action.
+If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action.
 
 ### Thorn Whip
-
-_Transmutation Cantrip_
+*Transmutation Cantrip*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -736,12 +667,10 @@ _Transmutation Cantrip_
 You create a long, vine-like whip covered in thorns that lashes out at your command toward a creature in range. Make a melee spell attack against the target. If the attack hits, the creature takes 1d6 piercing damage, and if the creature is [[Combat Rules#Size Category Table|Large or smaller]], you pull the creature up to 10 feet closer to you.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Thunderclap
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |                      |
 | ------------ | -------------------- |
@@ -753,12 +682,10 @@ _Evocation Cantrip_
 You create a burst of thunderous sound, which can be heard 100 feet away. Each creature other than you within 5 feet of you must make a Constitution saving throw. On a failed save, the creature takes 1d6 thunder damage.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ### Toll the Dead
-
-_Necromancy Cantrip_
+*Necromancy Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -770,12 +697,10 @@ _Necromancy Cantrip_
 You point at one creature you can see within range, and the sound of a dolorous bell fills the air around it for a moment. The target must succeed on a Wisdom saving throw or take 1d8 necrotic damage. If the target is missing any of its hit points, it instead takes 1d12 necrotic damage.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by one die when you reach 5th level (2d8 or 2d12), 11th level (3d8 or 3d12), and 17th level (4d8 or 4d12).
 
 ### True Strike
-
-_Divination Cantrip_ **Source: Homebrew**
+*Divination Cantrip* **Source: Homebrew**
 
 | Casting Info |                              |
 | ------------ | ---------------------------- |
@@ -787,12 +712,11 @@ _Divination Cantrip_ **Source: Homebrew**
 You extend your hand and point a finger at a target in range. Your magic grants you a brief insight into the target’s defenses. For the duration, you may add 1d6 to attack rolls you make against the target.
 
 ---
-
 **At Higher Levels.** The spell's bonus to attack rolls increases by one die when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
-### Vicious Mockery
 
-_Enchantment Cantrip_
+### Vicious Mockery
+*Enchantment Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -804,12 +728,10 @@ _Enchantment Cantrip_
 You unleash a string of insults laced with subtle enchantments at a creature you can see within range. If the target can hear you (though it need not understand you), it must succeed on a Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.
 
 ---
-
 **_At Higher Levels._** This spell’s damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).
 
 ### Virtue (UA)
-
-_Abjuration Cantrip_
+*Abjuration Cantrip*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -821,12 +743,10 @@ _Abjuration Cantrip_
 You touch one creature, imbuing it with vitality. If the target has at least 1 hit point, it gains a number of temporary hit points equal to 1d4 + your spellcasting ability modifier. The temporary hit points are lost when the spell ends.
 
 ---
-
 **At Higher Levels. (Homebrew)** The temporary hit points granted by this spell increase by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).
 
 ### Word of Radiance
-
-_Evocation Cantrip_
+*Evocation Cantrip*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -838,14 +758,11 @@ _Evocation Cantrip_
 You utter a divine word, and burning radiance erupts from you. Each creature of your choice that you can see within range must succeed on a Constitution saving throw or take 1d6 radiant damage.
 
 ---
-
 **_At Higher Levels._** The spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 
 ## 1st Level Spells
-
 ### Absorb Elements
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                                                                         |
 | ------------ | --------------------------------------------------------------------------------------- |
@@ -857,12 +774,10 @@ _1st-Level Abjuration_
 The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st.
 
 ### Alarm
-
-_1st-Level Abjuration (ritual)_
+*1st-Level Abjuration (ritual)*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -876,8 +791,7 @@ You set an alarm against unwanted intrusion. Choose a door, a window, or an area
 A mental alarm alerts you with a ping in your mind if you are within 1 mile of the warded area. This ping awakens you if you are sleeping. An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet.
 
 ### Animal Friendship
-
-_1st-Level enchantment_
+*1st-Level enchantment*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -889,12 +803,10 @@ _1st-Level enchantment_
 This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast’s Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a Wisdom saving throw or be charmed by you for the spell’s duration. If you or one of your companions harms the target, the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional beast for each slot level above 1st.
 
 ### Arcane Weapon (UA)
-
-_1st-Level Transmutation_ **Source: Unearthed Arcana 60 - The Artificer Returns**
+*1st-Level Transmutation* **Source: Unearthed Arcana 60 - The Artificer Returns**
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -908,12 +820,10 @@ You channel arcane energy into one simple or martial weapon you’re holding, an
 As a bonus action, you can change the damage type, choosing from the options above.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, you can maintain your concentration on the spell for up to 8 hours.
 
 ### Armor of Agathys
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -925,12 +835,10 @@ _1st-Level Abjuration_
 A protective magical force surrounds you, manifesting as a spectral frost that covers you and your gear. You gain 5 [[Combat Rules#Temporary Hit Points|temporary hit points]] for the duration. If a creature hits you with a melee attack while you have these hit points, the creature takes 5 cold damage.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, both the temporary hit points and the cold damage increase by 5 for each slot.
 
 ### Arms of Hadar
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |                       |
 | ------------ | --------------------- |
@@ -942,12 +850,10 @@ _1st-Level Conjuration_
 You invoke the power of Hadar, the Dark Hunger. Tendrils of dark energy erupt from you and batter all creatures within 10 feet of you. Each creature in that area must make a Strength saving throw. On a failed save, a target takes 2d6 necrotic damage and can’t take reactions until its next turn. On a successful save, the creature takes half damage, but suffers no other effect.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Bane
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -959,12 +865,10 @@ _1st-Level Enchantment_
 Up to three creatures of your choice that you can see within range must make Charisma saving throws. Whenever a target that fails this saving throw makes an attack roll or a saving throw before the spell ends, the target must roll a d4 and subtract the number rolled from the attack roll or saving throw.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.
 
 ### Beast Bond
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -976,8 +880,7 @@ _1st-Level Divination_
 You establish a telepathic link with one beast you touch that is friendly to you or charmed by you. The spell fails if the beast’s Intelligence is 4 or higher. Until the spell ends, the link is active while you and the beast are within line of sight of each other. Through the link, the beast can understand your telepathic messages to it, and it can telepathically communicate simple emotions and concepts back to you. While the link is active, the beast gains advantage on attack rolls against any creature within 5 feet of you that you can see.
 
 ### Bless
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -989,12 +892,10 @@ _1st-Level Enchantment_
 You bless up to three creatures of your choice within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target can roll a d4 and add the number rolled to the attack roll or saving throw.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.
 
 ### Burning Hands
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info                                      |                                                  |
 | ------------------------------------------------- | ------------------------------------------------ |
@@ -1008,12 +909,10 @@ As you hold your hands with thumbs touching and fingers spread, a thin sheet of 
 The fire ignites any flammable objects in the area that aren’t being worn or carried.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Catapult
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1025,12 +924,10 @@ _1st-Level Transmutation_
 Choose one object weighing 1 to 5 pounds within range that isn’t being worn or carried. The object flies in a straight line up to 90 feet in a direction you choose before falling to the ground, stopping early if it impacts against a solid surface. If the object would strike a creature, that creature must make a Dexterity saving throw. On a failed save, the object strikes the target and stops moving. When the object strikes something, the object and what it strikes each take 3d8 bludgeoning damage.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the maximum weight of objects that you can target with this spell increases by 5 pounds, and the damage increases by 1d8, for each slot level above 1st.
 
 ### Cause Fear
-
-_1st-Level necromancy_
+*1st-Level necromancy*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1042,12 +939,10 @@ _1st-Level necromancy_
 You awaken the sense of mortality in one creature you can see within range. A construct or an undead is immune to this effect. The target must succeed on a Wisdom saving throw or become frightened of you until the spell ends. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.
 
 ### Ceremony
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                                                    |
 | ------------ | ------------------------------------------------------------------ |
@@ -1071,8 +966,7 @@ You perform one of several religious ceremonies. When you cast the spell, choose
 **_Wedding._** You touch adult humanoids willing to be bonded together in marriage. For the next 7 days, each target gains a +2 bonus to AC while they are within 30 feet of each other. A creature can benefit from this rite again only if widowed.
 
 ### Chaos Bolt
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1100,12 +994,10 @@ If you roll the same number on both d8s, the chaotic energy leaps from the targe
 A creature can be targeted only once by each casting of this spell.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, each target takes 1d6 extra damage of the type rolled for each slot level above 1st.
 
 ### Charm Person
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1117,12 +1009,10 @@ _1st-Level Enchantment_
 You attempt to charm a humanoid you can see within range. It must make a Wisdom saving throw, and does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is charmed by you until the spell ends or until you or your companions do anything harmful to it. The charmed creature regards you as a friendly acquaintance. When the spell ends, the creature knows it was charmed by you.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.
 
 ### Chromatic Orb
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                                          |
 | ------------ | ---------------------------------------- |
@@ -1134,12 +1024,10 @@ _1st-Level Evocation_
 You hurl a 4-inch-diameter sphere of energy at a creature that you can see within range. You choose acid, cold, fire, lightning, poison, or thunder for the type of orb you create, and then make a ranged spell attack against the target. If the attack hits, the creature takes 3d8 damage of the type you chose.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.
 
 ### Color Spray
-
-_1st-Level Illusion_
+*1st-Level Illusion*
 
 | Casting Info |                     |
 | ------------ | ------------------- |
@@ -1153,12 +1041,10 @@ A dazzling array of flashing, colored light springs from your hand. Roll 6d10, t
 Starting with the creature that has the lowest current hit points, each creature affected by this spell is blinded until the end of your next turn. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for the creature to be affected.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d10 for each slot level above 1st.
 
 ### Command
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1180,12 +1066,10 @@ You speak a one-word command to a creature you can see within range. The target 
 **_Halt._** The target doesn’t move and takes no actions. A flying creature stays aloft, provided that it is able to do so. If it must move to stay aloft, it flies the minimum distance needed to remain in the air.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.
 
 ### Compelled Duel
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1199,8 +1083,7 @@ You attempt to compel a creature into a duel. One creature that you can see with
 The spell ends if you attack any other creature, if you cast a spell that targets a hostile creature other than the target, if a creature friendly to you damages the target or casts a harmful spell on it, or if you end your turn more than 30 feet away from the target.
 
 ### Comprehend Languages
-
-_1st-Level Divination (ritual)_
+*1st-Level Divination (ritual)*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1214,8 +1097,7 @@ For the duration, you understand the literal meaning of any spoken language that
 This spell doesn’t decode secret messages in a text or glyph, such as an arcane sigil, that isn’t part of a written language.
 
 ### Create or Destroy Water
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -1231,12 +1113,10 @@ You either create or destroy water.
 **_Destroy Water._** You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot cube within range.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you create or destroy 10 additional gallons of water, or the size of the cube increases by 5 feet, for each slot level above 1st.
 
 ### Cure Wounds
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1248,12 +1128,10 @@ _1st-Level Evocation_
 A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.
 
 ### Detect Evil and Good
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -1267,8 +1145,7 @@ For the duration, you know if there is an aberration, celestial, elemental, fey,
 The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.
 
 ### Detect Magic
-
-_1st-Level Divination (ritual)_
+*1st-Level Divination (ritual)*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -1282,8 +1159,7 @@ For the duration, you sense the presence of magic within 30 feet of you. If you 
 The spell can penetrate most barriers, but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.
 
 ### Detect Poison and Disease
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -1297,8 +1173,7 @@ For the duration, you can sense the presence and location of poisons, poisonous 
 The spell can penetrate most barriers, but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.
 
 ### Disguise Self
-
-_1st-Level Illusion_
+*1st-Level Illusion*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1312,8 +1187,7 @@ You make yourself – including your clothing, armor, weapons, and other belongi
 The changes wrought by this spell fail to hold up to physical inspection. For example, if you use this spell to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing or would feel your head and hair. If you use this spell to appear thinner than you are, the hand of someone who reaches out to touch you would bump into you while it was seemingly still in midair. To discern that you are disguised, a creature can use its action to inspect your appearance and must succeed on an Intelligence (Investigation) check against your spell save DC.
 
 ### Dissonant Whispers
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1325,12 +1199,10 @@ _1st-Level Enchantment_
 You whisper a discordant melody that only one creature of your choice within range can hear, wracking it with terrible pain. The target must make a Wisdom saving throw. On a failed save, it takes 3d6 psychic damage and must immediately use its reaction, if available, to move as far as its speed allows away from you. The creature doesn’t move into obviously dangerous ground, such as a fire or a pit. On a successful save, the target takes half as much damage and doesn’t have to move away. A deafened creature automatically succeeds on the save.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Distort Value
-
-_1st-Level Illusion_ **Source: Acquisitions Inc.**
+*1st-Level Illusion* **Source: Acquisitions Inc.**
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1342,12 +1214,10 @@ _1st-Level Illusion_ **Source: Acquisitions Inc.**
 You cast this spell on an object no more than 1 foot on a side, doubling the object's perceived value by adding illusionary flourish or reducing its perceived value by half with the help of illusionary dents and scratches. Anyone examining the object must roll an Investigation check against your spell DC.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a higher spell slot, you increase the size of the object by 1 foot per spell slot over 1st.
 
 ### Divine Flavor
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1359,8 +1229,7 @@ _1st-Level Evocation_
 Your prayer empowers you with divine radiance. Until the spell ends, your weapon attacks deal an extra 1d4 radiant damage on a hit.
 
 ### Earth Tremor
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -1372,12 +1241,10 @@ _1st-Level Evocation_
 You cause a tremor in the ground in a 10-foot radius. Each creature other than you in that area must make a Dexterity saving throw. On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone. If the ground in that area is loose earth or stone, it becomes [[Movement Rules#Difficult Terrain|difficult terrain]] until cleared.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Ensnaring Strike
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1391,12 +1258,10 @@ The next time you hit a creature with a weapon attack before this spell ends, a 
 While restrained by this spell, the target takes 1d6 piercing damage at the start of each of its turns. A creature restrained by the vines or one that can touch the creature can use its action to make a Strength check against your spell save DC. On a success, the target is freed.
 
 ---
-
 **_At Higher Levels._** If you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Entangle
-
-_1st-Level conjuration_
+*1st-Level conjuration*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1412,8 +1277,7 @@ A creature in the area when you cast the spell must succeed on a Strength saving
 When the spell ends, the conjured plants wilt away.
 
 ### Expeditious Retreat
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info |                |
 | ------------ | -------------- |
@@ -1425,8 +1289,7 @@ _1st-Level Transmutation_
 This spell allows you to move at an incredible pace. When you cast this spell, and then as a bonus action on each of your turns until the spell ends, you can take the Dash action.
 
 ### Faerie Fire
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1442,8 +1305,7 @@ Any creature in the area when the spell is cast is also outlined in light if it 
 Any attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can’t benefit from being invisible.
 
 ### False Life
-
-_1st-Level necromancy_
+*1st-Level necromancy*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1455,12 +1317,10 @@ _1st-Level necromancy_
 Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 temporary hit points for the duration.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you gain 5 additional temporary hit points for each slot level above 1st.
 
 ### Feather Fall
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info |                                                                               |
 | ------------ | ----------------------------------------------------------------------------- |
@@ -1472,8 +1332,7 @@ _1st-Level Transmutation_
 Choose up to five falling creatures within range. A falling creature’s rate of descent slows to 60 feet per round until the spell ends. If the creature lands before the spell ends, it takes no falling damage and can land on its feet, and the spell ends for that creature.
 
 ### Find Familiar
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |                                                                                                        |
 | ------------ | ------------------------------------------------------------------------------------------------------ |
@@ -1495,8 +1354,7 @@ You can’t have more than one familiar at a time. If you cast this spell while 
 Finally, when you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast the spell. Your familiar must be within 100 feet of you, and it must use its reaction to deliver the spell when you cast it. If the spell requires an attack roll, you use your attack modifier for the roll.
 
 ### Fog Cloud
-
-_1st-Level conjuration_
+*1st-Level conjuration*
 
 | Casting Info                                      |                                                                   |
 | ------------------------------------------------- | ----------------------------------------------------------------- |
@@ -1508,12 +1366,10 @@ _1st-Level conjuration_
 You create a 20-foot-radius [[Spellcasting Rules#Sphere|sphere]] of fog centered on a point within range. The sphere spreads around corners, and its area is [[Environment Rules#Heavily Obscured|heavily obscured]]. It lasts for the duration or until a [[Temperature and Weather Rules#Wind|wind of moderate or greater speed]] (at least 10 miles per hour) disperses it.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the radius of the fog increases by 20 feet for each slot level above 1st.
 
 ### Frost Fingers
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                     |
 | ------------ | ------------------- |
@@ -1527,12 +1383,10 @@ Freezing cold blasts from your fingertips in a 15-foot cone. Each creature in th
 The cold freezes nonmagical liquids in the area that aren't being worn or carried.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.
 
 ### Gift of Alacrity
-
-_1st-Level Divination_ **Source: Explorer's Guide to Wildemount**
+*1st-Level Divination* **Source: Explorer's Guide to Wildemount**
 
 | Casting Info                                      |          |
 | ------------------------------------------------- | -------- |
@@ -1544,8 +1398,7 @@ _1st-Level Divination_ **Source: Explorer's Guide to Wildemount**
 You touch a willing creature. For the duration, the target can add 1d8 to its [[Combat Rules#Initiative|initiative]] rolls.
 
 ### Goodberry
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1559,8 +1412,7 @@ Up to ten berries appear in your hand and are infused with magic for the duratio
 The berries lose their potency if they have not been consumed within 24 hours of the casting of this spell.
 
 ### Grease
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1574,8 +1426,7 @@ Slick grease covers the ground in a 10-foot square centered on a point within ra
 When the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or fall prone. A creature that enters the area or ends its turn there must also succeed on a Dexterity saving throw or fall prone.
 
 ### Guiding Bolt
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1587,12 +1438,10 @@ _1st-Level Evocation_
 A flash of light streaks toward a creature of your choice within range. Make a ranged spell attack against the target. On a hit, the target takes 4d6 radiant damage, and the next attack roll made against this target before the end of your next turn has advantage, thanks to the mystical dim light glittering on the target until then.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.
 
 ### Guiding Hand (UA)
-
-_1st-Level Divination (ritual)_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Divination (ritual)* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |                              |
 | ------------ | ---------------------------- |
@@ -1608,8 +1457,7 @@ When the hand appears, you name one major landmark, such as a city, mountain, ca
 If you don’t move toward the hand, it remains in place until you do and beckons for you to follow once every 1d4 minutes.
 
 ### Hail of Thorns
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1623,8 +1471,7 @@ The next time you hit a creature with a ranged weapon attack before the spell en
 **_At Higher Levels._** If you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st (to a maximum of 6d10).
 
 ### Healing Elixir (UA)
-
-_1st-Level Conjuration_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Conjuration* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info                                      |          |
 | ------------------------------------------------- | -------- |
@@ -1638,8 +1485,7 @@ You create a healing elixir in a simple vial that appears in your hand. The elix
 As an action, a creature can drink the elixir or administer it to another creature. The drinker regains 2d4 + 2 hit points.
 
 ### Healing Word
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                |
 | ------------ | -------------- |
@@ -1651,12 +1497,10 @@ _1st-Level Evocation_
 A creature of your choice that you can see within range regains hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d4 for each slot level above 1st.
 
 ### Hellish Rebuke
-
-_1st-Level evocation_
+*1st-Level evocation*
 
 | Casting Info                                      |                                                                                                                         |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -1668,12 +1512,10 @@ _1st-Level evocation_
 You point your finger, and the creature that damaged you is momentarily surrounded by hellish flames. The creature must make a Dexterity saving throw. It takes 2d10 fire damage on a failed save, or half as much damage on a successful one.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.
 
 ### Heroism
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1685,12 +1527,10 @@ _1st-Level Enchantment_
 A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being frightened and gains temporary hit points equal to your spellcasting ability modifier at the start of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.
 
 ### Hex
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -1706,12 +1546,10 @@ If the target drops to 0 hit points before this spell ends, you can use a bonus 
 A [[Spells#Remove Curse|Remove Curse]] cast on the target ends this spell early.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd or 4th level, you can maintain your concentration on the spell for up to 8 hours. When you use a spell slot of 5th level or higher, you can maintain your concentration on the spell for up to 24 hours.
 
 ### Hunter's Mark
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -1725,12 +1563,10 @@ You choose a creature you can see within range and mystically mark it as your qu
 If the target drops to 0 hit points before this spell ends, you can use a bonus action on a subsequent turn of yours to mark a new creature.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd or 4th level, you can maintain your concentration on the spell for up to 8 hours. When you use a spell slot of 5th level or higher, you can maintain your concentration on the spell for up to 24 hours.
 
 ### Ice Knife
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -1742,12 +1578,10 @@ _1st-Level Evocation_
 You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 piercing damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of the point where the ice exploded must succeed on a Dexterity saving throw or take 2d6 cold damage.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the cold damage increases by 1d6 for each slot level above 1st.
 
 ### Id Insinuation (UA)
-
-_1st-Level Enchantment_ **Source: Unearthed Arcana 66 - Fighter, Rogue, and Wizard**
+*1st-Level Enchantment* **Source: Unearthed Arcana 66 - Fighter, Rogue, and Wizard**
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1759,8 +1593,7 @@ _1st-Level Enchantment_ **Source: Unearthed Arcana 66 - Fighter, Rogue, and Wiza
 You unleash a torrent of conflicting desires in the mind of one creature you can see within range, impairing its ability to make decisions. The target must succeed on a Wisdom saving throw or be incapacitated. At the end of each of its turns, it takes 1d12 psychic damage, and it can then make another Wisdom saving throw. On a success, the spell ends on the target.
 
 ### Identify
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |                                         |
 | ------------ | --------------------------------------- |
@@ -1774,8 +1607,7 @@ You choose one object that you must touch throughout the casting of the spell. I
 If you instead touch a creature throughout the casting, you learn what spells, if any, are currently affecting it.
 
 ### Illusory Script
-
-_1st-Level Illusion (ritual)_
+*1st-Level Illusion (ritual)*
 
 | Casting Info |                                                                        |
 | ------------ | ---------------------------------------------------------------------- |
@@ -1791,8 +1623,7 @@ To you and any creatures you designate when you cast the spell, the writing appe
 Should the spell be dispelled, the original script and the illusion both disappear. A creature with truesight can read the hidden message.
 
 ### Inflict Wounds
-
-_1st-Level Necromancy_
+*1st-Level Necromancy*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1804,12 +1635,10 @@ _1st-Level Necromancy_
 Make a melee spell attack against a creature you can reach. On a hit, the target takes 3d10 necrotic damage.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d10 for each slot level above 1st.
 
 ### Jump
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -1821,8 +1650,7 @@ _1st-Level Transmutation_
 You touch a creature. The creature's [[Movement Rules#Jumping|jump distance]] is tripled until the spell ends.
 
 ### Longstrider
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1834,12 +1662,10 @@ _1st-Level Transmutation_
 You touch a creature. The target’s speed increases by 10 feet until the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.
 
 ### Mage Armor
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1851,8 +1677,7 @@ _1st-Level Abjuration_
 You touch a willing creature who isn’t wearing armor, and a protective magical force surrounds it until the spell ends. The target’s base AC becomes 13 + its Dexterity modifier. The spell ends if the target dons armor or if you dismiss the spell as an action.
 
 ### Magic Missile
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1864,12 +1689,10 @@ _1st-Level Evocation_
 You create three glowing darts of magical force. Each dart hits a creature of your choice that you can see within range. A dart deals 1d4 + 1 force damage to its target. The darts all strike simultaneously and you can direct them to hit one creature or several.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st.
 
 ### Magnify Gravity
-
-_1st-Level Transmutation_ **Source: Explorer's Guide to Wildemount**
+*1st-Level Transmutation* **Source: Explorer's Guide to Wildemount**
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -1883,12 +1706,10 @@ The gravity in a 10-foot-radius sphere centered on a point you can see within ra
 Until the start of your next turn, any object that isn't being worn or carried in the sphere requires a successful Strength check against your spell save DC to pick up or move.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.
 
 ### Protection from Evil and Good
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                                                            |
 | ------------ | -------------------------------------------------------------------------- |
@@ -1902,8 +1723,7 @@ Until the spell ends, one willing creature you touch is protected against certai
 The protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can't be charmed, frightened, or possessed by them. If the target is already charmed, frightened, or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect.
 
 ### Puppet (UA)
-
-_1st-Level Enchantment_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Enchantment* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1915,8 +1735,7 @@ _1st-Level Enchantment_ **Source: Unearthed Arcana 36 - Starter Spells**
 Your gesture forces one humanoid you can see within range to make a Constitution saving throw. On a failed save, the target must move up to its speed in a direction you choose. In addition, you can cause the target to drop whatever it is holding. This spell has no effect on a humanoid that is immune to being charmed.
 
 ### Purify Food and Drink
-
-_1st-Level Transmutation (ritual)_
+*1st-Level Transmutation (ritual)*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1928,8 +1747,7 @@ _1st-Level Transmutation (ritual)_
 All nonmagical food and drink within a 5-foot-radius sphere centered on a point of your choice within range is purified and rendered free of poison and disease.
 
 ### Ray of Sickness
-
-_1st-Level Necromancy_
+*1st-Level Necromancy*
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -1941,12 +1759,10 @@ _1st-Level Necromancy_
 A ray of sickening greenish energy lashes out toward a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 2d8 poison damage and must make a Constitution saving throw. On a failed save, it is also poisoned until the end of your next turn.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.
 
 ### Remote Access (UA)
-
-_1st-Level Transmutation_ **Source: Unearthed Arcana 7 - Modern Magic**
+*1st-Level Transmutation* **Source: Unearthed Arcana 7 - Modern Magic**
 
 | Casting Info |            |
 | ------------ | ---------- |
@@ -1958,8 +1774,7 @@ _1st-Level Transmutation_ **Source: Unearthed Arcana 7 - Modern Magic**
 You can use any electronic device within range as if it were in your hands. This is not a telekinesis effect. Rather, this spell allows you to simulate a device's mechanical functions electronically. You are able to access only functions that a person using the device manually would be able to access. You can use remote access with only one device at a time.
 
 ### Sanctuary
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                |
 | ------------ | -------------- |
@@ -1973,8 +1788,7 @@ You ward a creature within range against attack. Until the spell ends, any creat
 If the warded creature makes an attack, casts a spell that affects an enemy, or deals damage to another creature, this spell ends.
 
 ### Searing Smite
-
-_1st-Level evocation_
+*1st-Level evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -1988,12 +1802,10 @@ The next time you hit a creature with a melee weapon attack during the spell’s
 At the start of each of its turns until the spell ends, the target must make a Constitution saving throw. On a failed save, it takes 1d6 fire damage. On a successful save, the spells ends. If the target or a creature within 5 feet of it uses an action to put out the flames, or if some other effect douses the flames (such as the target being submerged in water), the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the initial extra damage dealt by the attack increases by 1d6 for each slot above 1st.
 
 ### Sense Emotion (UA)
-
-_1st-Level Divination_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Divination* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2005,8 +1817,7 @@ _1st-Level Divination_ **Source: Unearthed Arcana 36 - Starter Spells**
 You attune your senses to pick up the emotions of others for the duration. When you cast the spell, and as your action on each turn until the spell ends, you can focus your senses on one humanoid you can see within 30 feet of you. You instantly learn the target’s prevailing emotion, whether it’s love, anger, pain, fear, calm, or something else. If the target isn’t actually humanoid or it is immune to being charmed, you sense that it is calm.
 
 ### Shield
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                                                                                                           |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------- |
@@ -2015,11 +1826,10 @@ _1st-Level Abjuration_
 | Components   | V, S                                                                                                                      |
 | Duration     | 1 round                                                                                                                   |
 
-An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from _[[Spells#Magic Missile|Magic Missile]]_.
+An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from *[[Spells#Magic Missile|Magic Missile]]*.
 
 ### Shield of Faith
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -2029,10 +1839,8 @@ _1st-Level Abjuration_
 | Duration     | Concentration, up to 10 minutes |
 
 A shimmering field appears and surrounds a creature of your choice within range, granting it a +2 bonus to AC for the duration.
-
 ### Silent Image
-
-_1st-Level Illusion_
+*1st-Level Illusion*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -2048,8 +1856,7 @@ You can use your action to cause the image to move to any spot within range. As 
 Physical interaction with the image reveals it to be an illusion, because things can pass through it. A creature that uses its action to examine the image can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through the image.
 
 ### Silvery Barbs
-
-_1st-Level Enchantment_ **Source: Strixaven: A Curriculum of Chaos**
+*1st-Level Enchantment* **Source: Strixaven: A Curriculum of Chaos**
 
 | Casting Info |                                                                                                                                                  |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -2063,8 +1870,7 @@ You magically distract the triggering creature and turn its momentary uncertaint
 You can then choose a different creature you can see within range (you can choose yourself). The chosen creature has advantage on the next attack roll, ability check, or saving throw it makes within 1 minute. A creature can be empowered by only one use of this spell at a time.
 
 ### Sleep
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2078,12 +1884,10 @@ This spell sends creatures into a magical slumber. Roll 5d8, the total is how ma
 Starting with the creature that has the lowest current hit points, each creature affected by this spell falls unconscious until the spell ends, the sleeper takes damage, or someone uses an action to shake or slap the sleeper awake. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for that creature to be affected. Undead and creatures immune to being charmed aren’t affected by this spell.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d8 for each slot level above 1st.
 
 ### Snare
-
-_1st-Level Abjuration_
+*1st-Level Abjuration*
 
 | Casting Info |                                                  |
 | ------------ | ------------------------------------------------ |
@@ -2103,8 +1907,7 @@ A restrained creature can make a Dexterity saving throw at the end of each of it
 After the trap is triggered, the spell ends when no creature is restrained by it.
 
 ### Speak with Animals
-
-_1st-Level Divination_
+*1st-Level Divination*
 
 | Casting Info |            |
 | ------------ | ---------- |
@@ -2116,8 +1919,7 @@ _1st-Level Divination_
 You gain the ability to comprehend and verbally communicate with beasts for the duration. The knowledge and awareness of many beasts is limited by their intelligence, but at minimum, beasts can give you information about nearby locations and monsters, including whatever they can perceive or have perceived within the past day. You might be able to persuade a beast to perform a small favor for you, at the DM’s discretion.
 
 ### Sudden Awakening (UA)
-
-_1st-Level Enchantment_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Enchantment* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |                |
 | ------------ | -------------- |
@@ -2127,10 +1929,8 @@ _1st-Level Enchantment_ **Source: Unearthed Arcana 36 - Starter Spells**
 | Duration     | Instantaneous  |
 
 Each sleeping creature you choose within range awakens, and then each prone creature within range can stand up without expending any movement.
-
 ### Tasha's Caustic Brew
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2142,12 +1942,10 @@ _1st-Level Evocation_
 A stream of acid emanates from you in a line 30 feet long and 5 feet wide in a direction you choose. Each creature in the line must succeed on a Dexterity saving throw or be covered in acid for the spell’s duration or until a creature uses its action to scrape or wash the acid off itself or another creature. A creature covered in the acid takes 2d4 acid damage at the start of each of its turns.
 
 ---
-
 **At Higher Levels.** When you cast this spell using a spell slot 2nd level or higher, the damage increases by 2d4 for each slot level above 1st.
 
 ### Tasha's Hideous Laughter
-
-_1st-Level Enchantment_
+*1st-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2159,10 +1957,8 @@ _1st-Level Enchantment_
 A creature of your choice that you can see within range perceives everything as hilariously funny and falls into fits of laughter if this spell affects it. The target must succeed on a Wisdom saving throw or fall prone, becoming incapacitated and unable to stand up for the duration. A creature with an Intelligence score of 4 or less isn’t affected.
 
 At the end of each of its turns, and each time it takes damage, the target can make another Wisdom saving throw. The target has advantage on the saving throw if it’s triggered by damage. On a success, the spell ends.
-
 ### Tenser's Floating Disk
-
-_1st-Level Conjuration_
+*1st-Level Conjuration*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2178,8 +1974,7 @@ The disk is immobile while you are within 20 feet of it. If you move more than 2
 If you move more than 100 feet from the disk (typically because it can’t move around an obstacle to follow you), the spell ends.
 
 ### Thunderous Smite
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2191,8 +1986,7 @@ _1st-Level Evocation_
 The first time you hit with a melee weapon attack during this spell’s duration, your weapon rings with thunder that is audible within 300 feet of you, and the attack deals an extra 2d6 thunder damage to the target. Additionally, if the target is a creature, it must succeed on a Strength saving throw or be pushed 10 feet away from you and knocked prone.
 
 ### Thunderwave
-
-_1st-level evocation_
+*1st-level evocation*
 
 | Casting Info |                     |
 | ------------ | ------------------- |
@@ -2206,12 +2000,10 @@ A wave of thunderous force sweeps out from you. Each creature in a 15-foot cube 
 In addition, unsecured objects that are completely within the area of effect are automatically pushed 10 feet away from you by the spell’s effect, and the spell emits a thunderous boom audible out to 300 feet.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.
 
 ### Unearthly Chorus (UA)
-
-_1st-Level Illusion_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Illusion* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -2225,8 +2017,7 @@ Music of a style you choose fills the air around you in a 30-foot radius. The mu
 Until the spell ends, you make Charisma (Performance) checks with advantage. In addition, you can use a bonus action on each of your turns to beguile one creature you choose within 30 feet of you that can see you and hear the music. The creature must make a Charisma saving throw. If you or your companions are attacking it, the creature automatically succeeds on the saving throw. On a failure, the creature becomes friendly to you for as long as it can hear the music and for 1 hour thereafter. You make Charisma (Deception) checks and Charisma (Persuasion) checks against creatures made friendly by this spell with advantage.
 
 ### Unseen Servant
-
-_1st-Level Conjuration (ritual)_
+*1st-Level Conjuration (ritual)*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2242,8 +2033,7 @@ Once on each of your turns as a bonus action, you can mentally command the serva
 If you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.
 
 ### Wild Cunning (UA)
-
-_1st-Level Transmutation (ritual)_ **Source: Unearthed Arcana 36 - Starter Spells**
+*1st-Level Transmutation (ritual)* **Source: Unearthed Arcana 36 - Starter Spells**
 
 | Casting Info |               |
 | ------------ | ------------- |
@@ -2253,7 +2043,6 @@ _1st-Level Transmutation (ritual)_ **Source: Unearthed Arcana 36 - Starter Spell
 | Duration     | Instantaneous |
 
 You call out to the spirits of nature to aid you. When you cast this spell, choose one of the following effects:
-
 - If there are any tracks on the ground within range, you know where they are, and you make Wisdom (Survival) checks to follow these tracks with advantage for 1 hour or until you cast this spell again.
 - If there is edible forage within range, you know it and where to find it.
 - If there is clean drinking water within range, you know it and where to find it.
@@ -2262,8 +2051,7 @@ You call out to the spirits of nature to aid you. When you cast this spell, choo
 - Have the spirits instantly break down a campsite, which includes putting out a fire, taking down tents, packing up bags, and burying any rubbish.
 
 ### Witch Bolt
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info                                      |                                                                     |
 | ------------------------------------------------- | ------------------------------------------------------------------- |
@@ -2275,12 +2063,10 @@ _1st-Level Evocation_
 A beam of crackling, blue energy lances out toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against that creature. On a hit, the target takes 1d12 lightning damage, and on each of your turns for the duration, you can use your action to deal 1d12 lightning damage to the target automatically. The spell ends if you use your action to do anything else. The spell also ends if the target is ever outside the spell’s range or if it has total cover from you.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 2nd level or higher, the initial damage increases by 1d12 for each slot level above 1st.
 
 ### Wrathful Smite
-
-_1st-Level Evocation_
+*1st-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2292,8 +2078,7 @@ _1st-Level Evocation_
 The next time you hit with a melee weapon attack during this spell’s duration, your attack deals an extra 1d6 psychic damage. Additionally, if the target is a creature, it must make a Wisdom saving throw or be frightened of you until the spell ends. As an action, the creature can make a Wisdom check against your spell save DC to steel its resolve and end this spell.
 
 ### Zephyr Strike
-
-_1st-Level Transmutation_
+*1st-Level Transmutation*
 
 | Casting  Info |                               |
 | ------------- | ----------------------------- |
@@ -2307,10 +2092,8 @@ You move like the wind. For the duration, your movement doesn’t provoke opport
 Once before the spell ends, you can give yourself advantage on one weapon attack roll on your turn. That attack deals an extra 1d8 force damage on a hit. Whether you hit or miss, your walking speed increases by 30 feet until the end of that turn.
 
 ## 2nd Level Spells
-
 ### Aganazzar's Scorcher
-
-_2nd-Level Evocation_
+*2nd-Level Evocation*
 
 | Casting Info                                      |                                                |
 | ------------------------------------------------- | ---------------------------------------------- |
@@ -2322,12 +2105,10 @@ _2nd-Level Evocation_
 A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
 ### Aid
-
-_2nd-Level Abjuration_
+*2nd-Level Abjuration*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2341,8 +2122,7 @@ Your spell bolsters your allies with toughness and resolve. Choose up to three c
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, a target’s hit points increase by an additional 5 for each slot level above 2nd.
 
 ### Air Bubble
-
-_2nd-Level Conjuration_ **Source: Spelljammer: Adventures in Space - Astral Adventurer's Guide**
+*2nd-Level Conjuration* **Source: Spelljammer: Adventures in Space - Astral Adventurer's Guide**
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2354,12 +2134,10 @@ _2nd-Level Conjuration_ **Source: Spelljammer: Adventures in Space - Astral Adve
 You create a spectral globe around the head of a willing creature you can see within range. The globe is filled with fresh air that lasts until the spell ends. If the creature has more than one head, the globe of air appears around only one of its heads (which is all the creature needs to avoid suffocation, assuming that all its heads share the same respiratory system).
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, you can create two additional globes of fresh air for each slot level above 2nd.
 
 ### Alter Self
-
-_2nd-Level Transmutation_
+*2nd-Level Transmutation*
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -2377,8 +2155,7 @@ You assume a different form. When you cast the spell, choose one of the followin
 **_Natural Weapons._** You grow claws, fangs, spines, horns, or a different natural weapon of your choice. Your unarmed strikes deal 1d6 bludgeoning, piercing, or slashing damage, as appropriate to the natural weapon you chose, and you are proficient with your unarmed strikes. Finally, the natural weapon is magic and you have a +1 bonus to the attack and damage rolls you make using it.
 
 ### Animal Messenger
-
-_2nd-Level Enchantment (ritual)_
+*2nd-Level Enchantment (ritual)*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2392,12 +2169,10 @@ By means of this spell, you use an animal to deliver a message. Choose a Tiny be
 When the messenger arrives, it delivers your message to the creature that you described, replicating the sound of your voice. The messenger speaks only to a creature matching the description you gave. If the messenger doesn’t reach its destination before the spell ends, the message is lost, and the beast makes its way back to where you cast this spell.
 
 ---
-
 **_At Higher Levels._** If you cast this spell using a spell slot of 3rd level or higher, the duration of the spell increases by 48 hours for each slot level above 2nd.
 
 ### Arcane Lock
-
-_2nd-Level Abjuration_
+*2nd-Level Abjuration*
 
 | Casting Info |                                                                    |
 | ------------ | ------------------------------------------------------------------ |
@@ -2413,8 +2188,7 @@ You and the creatures you designate when you cast this spell can open the object
 While affected by this spell, the object is more difficult to break or force open; the DC to break it or pick any locks on it increases by 10.
 
 ### Augury
-
-_2nd-Level Divination (ritual)_
+*2nd-Level Divination (ritual)*
 
 | Casting Info |                                                                                  |
 | ------------ | -------------------------------------------------------------------------------- |
@@ -2436,8 +2210,7 @@ By casting gem-inlaid sticks, rolling dragon bones, laying out ornate cards, or 
 The spell doesn’t take into account any possible circumstances that might change the outcome, such as the casting of additional spells or the loss or gain of a companion. If you cast the spell two or more times before completing your next long rest, there is a cumulative 25 percent chance for each casting after the first that you get a random reading. The DM makes this roll in secret.
 
 ### Barkskin
-
-_2nd-Level Transmutation_
+*2nd-Level Transmutation*
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -2449,8 +2222,7 @@ _2nd-Level Transmutation_
 You touch a willing creature. Until the spell ends, the target’s skin has a rough, bark-like appearance, and the target’s AC can’t be less than 16, regardless of what kind of armor it is wearing.
 
 ### Beast Sense
-
-_2nd-Level Divination (ritual)_
+*2nd-Level Divination (ritual)*
 
 | Casting Info |                             |
 | ------------ | --------------------------- |
@@ -2462,8 +2234,7 @@ _2nd-Level Divination (ritual)_
 You touch a willing beast. For the duration of the spell, you can use your action to see through the beast’s eyes and hear what it hears, and continue to do so until you use your action to return to your normal senses.
 
 ### Blindness/Deafness
-
-_2nd-Level Necromancy_
+*2nd-Level Necromancy*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2475,12 +2246,10 @@ _2nd-Level Necromancy_
 You can blind or deafen a foe. Choose one creature that you can see within range to make a Constitution saving throw. If it fails, the target is either blinded or deafened (your choice) for the duration. At the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
 ### Blur
-
-_2nd-Level Illusion_
+*2nd-Level Illusion*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2492,8 +2261,7 @@ _2nd-Level Illusion_
 Your body becomes blurred, shifting and wavering to all who can see you. For the duration, any creature has disadvantage on attack rolls against you. An attacker is immune to this effect if it doesn't rely on sight, as with blindsight, or can see through illusions, as with truesight.
 
 ### Borrowed Knowledge
-
-_2nd-Level Divination_
+*2nd-Level Divination*
 
 | Casting Info |                                       |
 | ------------ | ------------------------------------- |
@@ -2505,8 +2273,7 @@ _2nd-Level Divination_
 You draw on knowledge from spirits of the past. Choose one skill in which you lack proficiency. For the spell's duration, you have proficiency in the chosen skill. The spell ends early if you cast it again.
 
 ### Branding Smite
-
-_2nd-Level Evocation_
+*2nd-Level Evocation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2518,12 +2285,10 @@ _2nd-Level Evocation_
 The next time you hit a creature with a weapon attack before this spell ends, the weapon gleams with astral radiance as you strike. The attack deals an extra 2d6 radiant damage to the target, which becomes visible if it is invisible, and the target sheds dim light in a 5-foot radius and can’t become invisible until the spell ends.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the extra damage increases by 1d6 for each slot level above 2nd.
 
 ### Calm Emotions
-
-_2nd-Level Enchantment_
+*2nd-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2537,8 +2302,7 @@ You attempt to suppress strong emotions in a group of people. Each humanoid in a
 Alternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the DM rules otherwise.
 
 ### Cloud of Daggers
-
-_2nd-Level Conjuration_
+*2nd-Level Conjuration*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2550,12 +2314,9 @@ _2nd-Level Conjuration_
 You fill the air with spinning daggers in a cube 5 feet on each side, centered on a point you choose within range. A creature takes 4d4 slashing damage when it enters the spell’s area for the first time on a turn or starts its turn there.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 2d4 for each slot level above 2nd.
-
 ### Continual Flame
-
-_2nd-Level Evocation_
+*2nd-Level Evocation*
 
 | Casting Info |                                                           |
 | ------------ | --------------------------------------------------------- |
@@ -2567,8 +2328,7 @@ _2nd-Level Evocation_
 A flame, equivalent in brightness to a torch, springs forth from an object that you touch. The effect looks like a regular flame, but it creates no heat and doesn’t use oxygen. A continual flame can be covered or hidden but not smothered or quenched.
 
 ### Cordon of Arrows
-
-_2nd-Level Transmutation_
+*2nd-Level Transmutation*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2584,8 +2344,7 @@ When you cast this spell, you can designate any creatures you choose, and the sp
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the amount of ammunition that can be affected increases by two for each slot level above 2nd.
 
 ### Crown of Madness
-
-_2nd-Level Enchantment_
+*2nd-Level Enchantment*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2601,8 +2360,7 @@ The charmed target must use its action before moving on each of its turns to mak
 On your subsequent turns, you must use your action to maintain control over the target, or the spell ends. Also, the target can make a Wisdom saving throw at the end of each of its turns. On a success, the spell ends.
 
 ### Darkness
-
-_2nd-Level Evocation_
+*2nd-Level Evocation*
 
 | Casting Info |                                 |
 | ------------ | ------------------------------- |
@@ -2618,8 +2376,7 @@ If the point you choose is on an object you are holding or one that isn’t bein
 If any of this spell’s area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.
 
 ### Darkvision
-
-_2nd-Level Transmutation_
+*2nd-Level Transmutation*
 
 | Casting Info |          |
 | ------------ | -------- |
@@ -2631,8 +2388,7 @@ _2nd-Level Transmutation_
 You touch a willing creature to grant it the ability to see in the dark. For the duration, that creature has darkvision out to a range of 60 feet.
 
 ### Detect Thoughts
-
-_2nd-Level Divination_
+*2nd-Level Divination*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2652,8 +2408,7 @@ You can also use this spell to detect the presence of thinking creatures you can
 Once you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can’t see it, but it must still be within range.
 
 ### Dragon's Breath
-
-_2nd-Level Transmutation_
+*2nd-Level Transmutation*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2665,12 +2420,10 @@ _2nd-Level Transmutation_
 You touch one willing creature and imbue it with the power to spew magical energy from its mouth, provided it has one. Choose acid, cold, fire, lightning, or poison. Until the spell ends, the creature can use an action to exhale energy of the chosen type in a 15-foot cone. Each creature in that area must make a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save, or half as much damage on a successful one.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
 
 ### Dust Devil
-
-_2nd-Level Conjuration_
+*2nd-Level Conjuration*
 
 | Casting Info |                               |
 | ------------ | ----------------------------- |
@@ -2686,7 +2439,6 @@ Any creature that ends its turn within 5 feet of the dust devil must make a Stre
 As a bonus action, you can move the dust devil up to 30 feet in any direction. If the dust devil moves over sand, dust, loose dirt, or small gravel, it sucks up the material and forms a 10-foot-radius cloud of debris around itself that lasts until the start of your next turn. The cloud heavily obscures its area.
 
 ---
-
 **_At Higher Levels._** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
 ### Earthbind
@@ -2699,10 +2451,8 @@ As a bonus action, you can move the dust devil up to 30 feet in any direction. I
 | [[Spellcasting Rules#Duration\|Duration]]         | [[Spellcasting Rules#Concentration\|concentration]], up to 1 min |
 
 Choose one creature you can see within range. Yellow strips of magical energy loop around the creature. The target must succeed on a [[Ability Scores#Saving Throws|Strength saving throw]] or its [[Monster Rules#Fly|flying speed]] (if any) is reduced to 0 feet for the spell’s duration. An airborne creature affected by this spell descends at 60 feet per round until it reaches the ground or the spell ends.
-
 #### DM ruling:
-
-- Much like the _[[Spells#Feather Fall|Feather Fall]]_ spell, a creature descending under the effects of this spell takes no fall damage.
+- Much like the *[[Spells#Feather Fall|Feather Fall]]* spell, a creature descending under the effects of this spell takes no fall damage.
 
 ### Enhance Ability
 
@@ -2726,10 +2476,8 @@ You touch a creature and bestow upon it a magical enhancement. Choose one of the
 - **_Fox’s Cunning._** The target has advantage on Intelligence checks.
 
 - **_Owl’s Wisdom._** The target has advantage on Wisdom checks.
-
 ---
-
-_**At Higher Levels.**_
+***At Higher Levels.*** 
 When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
 ### Enlarge/Reduce
@@ -2806,8 +2554,7 @@ You evoke a fiery blade in your free hand. The blade is similar in size and shap
 You can use your action to make a melee spell attack with the fiery blade. On a hit, the target takes 3d6 fire damage. The flaming blade sheds bright light in a 10-foot radius and dim light for an additional 10 feet.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for every two slot levels above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for every two slot levels above 2nd.
 
 ### Flaming Sphere
 
@@ -2825,8 +2572,7 @@ As a bonus action, you can move the sphere up to 30 feet. If you ram the sphere 
 When you move the sphere, you can direct it over barriers up to 5 feet tall and jump it across pits up to 10 feet wide. The sphere ignites flammable objects not being worn or carried, and it sheds bright light in a 20-foot radius and dim light for an additional 20 feet.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
 
 ### Flock of Familiars
 
@@ -2844,10 +2590,9 @@ Familiars summoned by this spell can telepathically communicate with you and sha
 When you cast a spell with a range of touch, one of the familiars conjured by this spell can deliver the spell, as normal. However, you can cast a touch spell through only one familiar per turn.
 
 ---
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you conjure an additional familiar for each slot level above 2nd.
 
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you conjure an additional familiar for each slot level above 2nd.
-
-### Fortune's Favor
+###  Fortune's Favor
 
 | Casting Info                                      |                                                                         |
 | ------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -2861,8 +2606,7 @@ You impart latent luck to yourself or one willing creature you can see within ra
 If the original d20 roll has advantage or disadvantage, the creature rolls the additional d20 after advantage or disadvantage has been applied to the original roll.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
 ### Gentle Repose
 
@@ -2921,8 +2665,7 @@ Until the spell ends, whenever you or a creature you can see moves into the spir
 As a bonus action on your turn, you can move the Spirit up to 30 feet to a space you can see. The spirit can heal a number of times equal to 1 + your spellcasting ability modifier (minimum of twice). After healing that number of times, the spirit disappears.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the healing increases 1d6 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the healing increases 1d6 for each slot level above 2nd.
 
 ### Heat Metal
 
@@ -2938,8 +2681,7 @@ Choose a manufactured metal object, such as a metal weapon or a suit of heavy or
 If a creature is holding or wearing the object and takes the damage from it, the creature must succeed on a Constitution saving throw or drop the object if it can. If it doesn’t drop the object, it has disadvantage on attack rolls and ability checks until the start of your next turn.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
 ### Hold Person
 
@@ -2953,8 +2695,7 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level
 Choose a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be paralyzed for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them.
 
 ### Immovable Object
 
@@ -2970,8 +2711,7 @@ You touch an object that weighs no more than 10 pounds and cause it to become ma
 If the object is fixed in the air, it can hold up to 4,000 pounds of weight. More weight causes the object to fall. Otherwise, a creature can use an action to make a Strength check against your spell save DC. On a success, the creature can move the object up to 10 feet.
 
 ---
-
-_**At Higher Levels.**_ If you cast this spell using a spell slot of 4th or 5th level, the DC to move the object increases by 5, it can carry up to 8,000 pounds of weight, and the duration increases to 24 hours. If you cast this spell using a spell slot of 6th level or higher, the DC to move the object increases by 10, it can carry up to 20,000 pounds of weight, and the effect is permanent until dispelled.
+***At Higher Levels.*** If you cast this spell using a spell slot of 4th or 5th level, the DC to move the object increases by 5, it can carry up to 8,000 pounds of weight, and the duration increases to 24 hours. If you cast this spell using a spell slot of 6th level or higher, the DC to move the object increases by 10, it can carry up to 20,000 pounds of weight, and the effect is permanent until dispelled.
 
 ### Invisibility
 
@@ -2985,8 +2725,7 @@ _**At Higher Levels.**_ If you cast this spell using a spell slot of 4th or 5th 
 A creature you touch becomes invisible until the spell ends. Anything the target is wearing or carrying is invisible as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.
 
 ### Ji'im's Glowing Gall
 
@@ -2997,7 +2736,7 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level
 | [[Spellcasting Rules#Components\|Components]]     | S, M (a [[Combat Rules#Size Category Table\|tiny]] object and 2gp, which are consumed as tax for using the spell) |
 | [[Spellcasting Rules#Duration\|Duration]]         | 1 min                                                                                                             |
 
-When you cast the spell, you hurl the object that is part of the spell's material component to any spot within range. The object lights up as if under the effect of a [[Spells#Light|light cantrip]]. Each creature of your choice that you can see within 30 feet of the object must succeed on a Wisdom saving throw or be distracted for the duration. While distracted, a creature has disadvantage on Wisdom (Perception) checks and initiative rolls.
+When you cast the spell, you hurl the object that is part of the spell's material component to any spot within range. The object lights up as if under the effect of a [[Spells#Light|light cantrip]]. Each creature of your choice that you can see within 30 feet of the object must succeed on a Wisdom saving throw or be distracted for the duration. While distracted, a creature has disadvantage on Wisdom (Perception) checks and initiative rolls. 
 
 ### Kinetic Jaunt
 
@@ -3112,8 +2851,7 @@ The triggering circumstance can be as general or as detailed as you like, though
 You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic weapon with a +1 bonus to attack rolls and damage rolls.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 4th level or higher, the bonus increases to +2. When you use a spell slot of 6th level or higher, the bonus increases to +3.
+***At Higher Levels.*** When you cast this spell using a spell slot of 4th level or higher, the bonus increases to +2. When you use a spell slot of 6th level or higher, the bonus increases to +3.
 
 ### Makshi'ilan's Earthen Grasp
 
@@ -3144,8 +2882,8 @@ As an action, you can cause the hand to reach for a different creature or to mov
 A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage and no damage at the end of its next turn.
 
 ---
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage (both initial and later) increases by 1d4 for each slot level above 2nd.
 
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage (both initial and later) increases by 1d4 for each slot level above 2nd.
 
 ### Mind Spike
 
@@ -3159,8 +2897,7 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level
 You reach into the mind of one creature you can see within range. The target must make a Wisdom saving throw, taking 3d8 psychic damage on a failed save, or half as much damage on a successful one. On a failed save, you also always know the target's location until the spell ends, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can’t become hidden from you, and if it’s invisible, it gains no benefit from that condition against you.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
 ### Mirror Image
 
@@ -3210,8 +2947,7 @@ A shapechanger makes its saving throw with disadvantage. If it fails, it also in
 On each of your turns after you cast this spell, you can use an action to move the beam up to 60 feet in any direction.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d10 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d10 for each slot level above 2nd.
 
 ### Nathair's Mischief
 
@@ -3224,12 +2960,13 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level
 
 You fill a 20-foot cube you can see within range with fey and draconic magic. Roll on the Mischievous Surge table to determine the magical effect produced, and roll again at the start of each of your turns until the spell ends. You can move the cube up to 10 feet before you roll.
 
-| \*\*d4 `dice:1d4` \*\* | **Effect**                                                                                                                                                                                                         |
+| **d4 `dice:1d4` ** | **Effect**                                                                                                                                                                                                         |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1                  | The smell of apple pie fills the air, and each creature in the cube must succeed on a Wisdom saving throw or become charmed by you until the start of your next turn.                                              |
 | 2                  | Bouquets of flowers appear all around, and each creature in the cube must succeed on a Dexterity saving throw or be blinded until the start of your next turn as the flowers spray water in their faces.           |
 | 3                  | Each creature in the cube must succeed on a Wisdom saving throw or begin giggling until the start of your next turn. A giggling creature is incapacitated and uses all its movement to move in a random direction. |
 | 4                  | Drops of molasses appear and hover in the cube, turning it into difficult terrain until the start of your next turn.                                                                                               |
+
 
 ### Nystul's Magic Aura
 
@@ -3258,6 +2995,7 @@ When you cast the spell, choose one or both of the following effects. The effect
 | [[Spellcasting Rules#Duration\|Duration]]         | [[Spellcasting Rules#Concentration\|concentration]], up to 1 hr |
 
 A veil of shadows and silence radiates from you, masking you and your companions from detection. For the duration, each creature you choose within 30 feet of you (including you) has a +10 bonus to Dexterity (Stealth) checks and can’t be tracked except by magical means. A creature that receives this bonus leaves behind no tracks or other traces of its passage.
+
 
 ### Phantasmal Force
 
@@ -3290,8 +3028,7 @@ An affected target is so convinced of the phantasm’s reality that it can even 
 Up to six creatures of your choice that you can see within range each regain hit points equal to 2d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d8 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the healing increases by 1d8 for each slot level above 2nd.
 
 ### Protection from Poison
 
@@ -3346,8 +3083,7 @@ At the end of each of the target’s turns, it can make a Constitution saving th
 A burst of cold energy emanates from you in a 30-foot cone. Each creature in that area must make a Constitution saving throw. On a failed save, a creature takes 3d8 cold damage and is hindered by ice formations for 1 minute, or until it or another creature within reach of it uses an action to break away the ice. A creature hindered by ice has its [[Movement Rules#Speed|speed]] reduced to 0. On a successful save, a creature takes half as much damage and isn’t hindered by ice.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 1d8 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, increase the cold damage by 1d8 for each slot level above 2nd.
 
 ### Rope Trick
 
@@ -3378,8 +3114,7 @@ Anything inside the extradimensional space drops out when the spell ends.
 You create three rays of fire and hurl them at targets within range. You can hurl them at one target or several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 fire damage.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you create one additional ray for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you create one additional ray for each slot level above 2nd.
 
 ### See Invisibility
 
@@ -3406,8 +3141,7 @@ You weave together threads of shadow to create a sword of solidified gloom in yo
 If you drop the weapon or throw it, it dissipates at the end of the turn. Thereafter, while the spell persists, you can use a bonus action to cause the sword to reappear in your hand.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a 3rd- or 4th-level spell slot, the damage increases to 3d8. When you cast it using a 5th- or 6th-level spell slot, the damage increases to 4d8. When you cast it using a spell slot of 7th level or higher, the damage increases to 5d8.
+***At Higher Levels.*** When you cast this spell using a 3rd- or 4th-level spell slot, the damage increases to 3d8. When you cast it using a 5th- or 6th-level spell slot, the damage increases to 4d8. When you cast it using a spell slot of 7th level or higher, the damage increases to 5d8.
 
 ### Shatter
 
@@ -3423,8 +3157,7 @@ A sudden loud ringing noise, painfully intense, erupts from a point of your choi
 A nonmagical object that isn’t being worn or carried also takes the damage if it’s in the spell’s area.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
 
 ### Silence
 
@@ -3460,8 +3193,7 @@ You cause up to ten words to form in a part of the sky you can see. The words ap
 A flurry of magic snowballs erupts from a point you choose within range. Each creature in a 5-foot-radius sphere centered on that point must make a Dexterity saving throw. A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
 
 ### Spider Climb
 
@@ -3505,8 +3237,7 @@ As a bonus action on your turn, you can move the weapon up to 20 feet and repeat
 The weapon can take whatever form you choose. Clerics of deities who are associated with a particular weapon (as St. Cuthbert is known for his mace and Thor for his hammer) make this spell’s effect resemble that weapon.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for every two slot levels above the 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for every two slot levels above the 2nd.
 
 ### Spray of Cards
 
@@ -3520,8 +3251,7 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level
 You spray a 15-foot cone of spectral cards. Each creature in that area must make a Dexterity saving throw. On a failed save, a creature takes 2d10 force damage and has the blinded condition until the end of its next turn. On a successful save, a creature takes half as much damage only.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d10 for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d10 for each slot level above 2nd.
 
 ### Suggestion
 
@@ -3554,66 +3284,11 @@ You call forth a bestial spirit. It manifests in an unoccupied space that you ca
 The creature is an ally to you and your companions. In combat, the creature shares your initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don’t issue any, it takes the Dodge action and uses its move to avoid danger.
 
 ---
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, use the higher level where the spell’s level appears in the stat block.
 
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, use the higher level where the spell’s level appears in the stat block.
 
-```statblock
-layout: Basic 5e Layout
-image: 
-name: Bestial Spirit
-size: Small
-type: beast
-alignment: unaligned
-ac: "11 + level of the spell"
-hp: Number
-hit_dice: 
-speed: 
-stats: 
-fage_stats: 
-saves:
-  - dash: 
-  - potato: 
-  - stew: 
-skillsaves:
-  - fake-skill: 
-  - turtle: 
-damage_vulnerabilities: 
-damage_resistances: 
-damage_immunities: 
-condition_immunities: 
-senses: string
-languages: string
-cr: number
-spells:
-  - 
-  - 
-  -  
-traits:
-  - name: 
-    desc: 
-  - name: 
-    desc: 
-actions:
-  - name: 
-    desc: 
-  - name: 
-    desc: 
-legendary_actions:
-  - name: 
-    desc: 
-  - name: 
-    desc: 
-bonus_actions:
-  - name: 
-    desc: 
-  - name: 
-    desc: 
-reactions:
-  - name: 
-    desc: 
-  - name: 
-    desc: 
-```
+<div class="statblock-plugin-parent"><div class="block-language-statblock statblock-plugin-container"><div class="container svelte-1unaafm"><div class="bestial-spirit basic-5e-layout svelte-1unaafm obsidian-statblock-plugin statblock"><div class="bar svelte-zyyfbl"></div> <div class="statblock-content-container" style="--statblock-column-width: 400px;"><div class="statblock-content svelte-420xq"><div class="column"><div class="statblock-item-container inline-container statblock-item-inline"><div class="statblock-inline-item group-container"><div class="statblock-item-container group-container "><div class="statblock-item-container inline-container "><div class="statblock-item-container inline-container statblock-item-inline"><div class="statblock-inline-item heading-container"><div class="statblock-item-container heading-container "><div class="flex-container svelte-14k5qsm"><h1 class="heading statblock-heading name svelte-14k5qsm"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Bestial Spirit</div> </h1></div></div></div><div class="statblock-inline-item inline-container"><div class="statblock-item-container inline-container "><div class="statblock-item-container inline-container statblock-item-inline"></div></div></div></div></div><div class="statblock-item-container subheading-container "><div class="subheading svelte-1fyuyh"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Small, beast, unaligned</div></div></div></div></div><div class="statblock-inline-item image-container"></div></div><div class="statblock-item-container rule-container"><div class="tapered-rule svelte-k72li0"></div></div><div class="statblock-item-container property-container "><div class="line ac svelte-1rketb6"><span class="property-name svelte-1rketb6">Armor Class</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">11 + level of the spell</p></div></div></div><div class="statblock-item-container property-container "><div class="line hp svelte-1rketb6"><span class="property-name svelte-1rketb6">Hit Points</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">Number</p></div></div></div><div class="statblock-item-container rule-container"><div class="tapered-rule svelte-k72li0"></div></div><div class="statblock-item-container saves-container "><div class="info"><div class="line saves saves svelte-1vwmbsx"><span class="property-name svelte-1vwmbsx">Saves</span> <div class="property-text svelte-1vwmbsx"></div></div></div></div><div class="statblock-item-container saves-container "><div class="info"><div class="line skills skillsaves svelte-1vwmbsx"><span class="property-name svelte-1vwmbsx">Skills</span> <div class="property-text svelte-1vwmbsx"></div></div></div></div><div class="statblock-item-container property-container "><div class="line senses svelte-1rketb6"><span class="property-name svelte-1rketb6">Senses</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">string</p></div></div></div><div class="statblock-item-container property-container "><div class="line languages svelte-1rketb6"><span class="property-name svelte-1rketb6">Languages</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">string</p></div></div></div><div class="statblock-item-container inline-container statblock-item-inline"><div class="statblock-inline-item property-container"><div class="statblock-item-container property-container "><div class="line cr svelte-1rketb6"><span class="property-name svelte-1rketb6">Challenge</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">-</p></div></div></div></div><div class="statblock-inline-item property-container"><div class="statblock-item-container property-container "><div class="line cr svelte-1rketb6"><span class="property-name svelte-1rketb6">Proficiency Bonus</span> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">-</p></div></div></div></div></div><div class="statblock-item-container rule-container"><div class="tapered-rule svelte-k72li0"></div></div><div class="statblock-item-container traits-container "><div class="statblock-item-container statblock-trait-prop"><div class="property  traits trait svelte-1d2gp4n"> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">null</p></div> </div></div></div><div class="statblock-item-container traits-container "><div class="statblock-section-heading"><h3 class="section-header actions svelte-1ascaxr"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Actions</div></h3></div><div class="statblock-item-container statblock-trait-prop"><div class="property  actions trait svelte-1d2gp4n"> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">null</p></div> </div></div></div><div class="statblock-item-container traits-container "><div class="statblock-section-heading"><h3 class="section-header bonus-actions svelte-1ascaxr"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Bonus Actions</div></h3></div><div class="statblock-item-container statblock-trait-prop"><div class="property  bonus_actions trait svelte-1d2gp4n"> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">null</p></div> </div></div></div><div class="statblock-item-container group-container "><h3 class="section-header legendary-actions svelte-1ascaxr"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Legendary Actions</div></h3></div><div class="statblock-item-container traits-container "><div class="statblock-item-container statblock-trait-prop"><div class="property  legendary_actions trait svelte-1d2gp4n"> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">null</p></div> </div></div></div><div class="statblock-item-container traits-container "><div class="statblock-section-heading"><h3 class="section-header reactions svelte-1ascaxr"><div class="statblock-rendered-text-content inline svelte-1lnliuc">Reactions</div></h3></div><div class="statblock-item-container statblock-trait-prop"><div class="property  reactions trait svelte-1d2gp4n"> <div class="statblock-markdown svelte-1c3hzq4"><p dir="auto">null</p></div> </div></div></div></div></div></div> <div class="bar svelte-zyyfbl"></div></div> <div class="icons svelte-1unaafm"></div></div></div></div>
+
 
 ### Tasha's Mind Whip
 
@@ -3627,8 +3302,7 @@ reactions:
 You psychically lash out at one creature you can see within range. The target must make an Intelligence saving throw. On a failed save, the target takes 3d6 psychic damage, and it can’t take a reaction until the end of its next turn. Moreover, on its next turn, it must choose whether it gets a move, an action, or a bonus action; it gets only one of the three. On a successful save, the target takes half as much damage and suffers none of the spell’s other effects.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd. The creatures must be within 30 feet of each other when you target them.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd. The creatures must be within 30 feet of each other when you target them.
 
 ### Thought Shield
 
@@ -3653,8 +3327,7 @@ You weave a clouding veil over the mind of one creature you touch. For the durat
 You magically twist space around another creature you can see within range. The target must succeed on a Constitution saving throw (the target can choose to fail), or the target is teleported to an unoccupied space of your choice that you can see within range. The chosen space must be on a surface or in a liquid that can support the target without the target having to squeeze.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the range of the spell increases by 30 feet for each slot level above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the range of the spell increases by 30 feet for each slot level above 2nd.
 
 ### Warding Bond
 
@@ -3699,15 +3372,14 @@ The wind has the following effects:
 | [[Spellcasting Rules#Components\|Components]]     | V, S, M                                                          |
 | [[Spellcasting Rules#Duration\|Duration]]         | [[Spellcasting Rules#Concentration\|concentration]], up to 1 min |
 
-For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.
+For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.  
 
-If you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.
+If you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.  
 
 The spell can penetrate most barriers but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.
 
 ---
-
-_**At Higher Levels.**_
+***At Higher Levels.*** 
 
 ### Web
 
@@ -3742,8 +3414,7 @@ You invoke both death and life upon a 10-foot-radius sphere centered on a point 
 In addition, one creature of your choice in that area can spend and roll one of its unspent Hit Dice and regain a number of hit points equal to the roll plus your spellcasting ability modifier.
 
 ---
-
-_**At Higher Levels.**_ When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot above 2nd, and the number of Hit Dice that can be spent and added to the healing roll increases by one for each slot above 2nd.
+***At Higher Levels.*** When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot above 2nd, and the number of Hit Dice that can be spent and added to the healing roll increases by one for each slot above 2nd.
 
 ### Wristpocket
 
@@ -3772,7 +3443,6 @@ You create a magical zone that guards against deception in a 15-foot-radius sphe
 An affected creature is aware of the spell and can thus avoid answering questions to which it would normally respond with a lie. Such creatures can be evasive in its answers as long as it remains within the boundaries of the truth.
 
 ## 3rd Level Spells
-
 ### Animate Dead
 
 ### Antagonize
@@ -3894,8 +3564,7 @@ An affected creature is aware of the spell and can thus avoid answering question
 ### Slow
 
 ### Speak with Dead
-
-_3rd Level Necromancy_
+*3rd Level Necromancy*
 
 | Casting Info                                      |                                      |
 | ------------------------------------------------- | ------------------------------------ |
@@ -3946,7 +3615,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Wind Wall
 
 ## 4th Level Spells
-
 ### Arcane Eye
 
 ### Aura of Life
@@ -4064,7 +3732,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Watery Sphere
 
 ## 5th Level Spells
-
 ### Animate Objects
 
 ### Antilife Shell
@@ -4194,7 +3861,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Wrath of Nature
 
 ## 6th Level Spells
-
 ### Arcane Gate
 
 ### Blade Barrier
@@ -4237,7 +3903,7 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 
 ### Harm
 
-### Heal
+###  Heal
 
 ### Hero's Feast
 
@@ -4294,7 +3960,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Word of Recall
 
 ## 7th Level Spells
-
 ### Conjure Celestial
 
 ### Conjure Hezrou (UA)
@@ -4352,7 +4017,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Whirlwind
 
 ## 8th Level Spells
-
 ### Abi-Dalzim's Horrid Wilting
 
 ### Animal Shapes
@@ -4398,7 +4062,6 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Tsunami
 
 ## 9th Level Spells
-
 ### Astral Projection
 
 ### Blade of Disaster
@@ -4442,3 +4105,4 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 ### Weird
 
 ### Wish
+

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Wizard Class/Wizard Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Wizard Class/Wizard Spell List
 created: 2025-12-03T00:53:51.851Z
 modified: 2026-04-23T01:46:40.544Z
 published: 2026-04-23T01:46:40.544Z
@@ -10,7 +10,6 @@ tags:
 ---
 
 # Wizard Spells
-
 ## Wizard Cantrips
 
 | Spell Name                                      | School            | Casting Time | Range                 | Duration                      | Components |
@@ -48,7 +47,6 @@ tags:
 | [[Spells#Thunderclap\|Thunderclap]]             | _Evocation_       | 1 Action     | Self (5-foot radius)  | Instantaneous                 | S          |
 | [[Spells#Toll the Dead\|Toll the Dead]]         | _Necromancy_      | 1 Action     | 60 feet               | Instantaneous                 | V, S       |
 | [[Spells#True Strike\|True Strike]]             | _Divination_      | 1 Action     | 30 feet               | Concentration up to 1 round   | S          |
-
 ## 1st Level Wizard Spells
 
 | Spell Name                                                              | School             | Casting Time   | Range                 | Duration                        | Components |
@@ -181,7 +179,6 @@ tags:
 |[Wristpocket](https://dnd5e.wikidot.com/spell:wristpocket)|_Conjuration D_|1 Action _R_|Self|Concentration, up to 1 hour|S|
 
 ## 3rd Level Wizard Spells
-
 | Spell Name                                                                                    | School          | Casting Time   | Range                            | Duration                        | Components |
 | --------------------------------------------------------------------------------------------- | --------------- | -------------- | -------------------------------- | ------------------------------- | ---------- |
 | [Animate Dead](https://dnd5e.wikidot.com/spell:animate-dead)                                  | _Necromancy_    | 1 Minute       | 10 feet                          | Instantaneous                   | V, S, M    |
@@ -246,7 +243,6 @@ tags:
 | [Wall of Sand](https://dnd5e.wikidot.com/spell:wall-of-sand)                                  | _Evocation_     | 1 Action       | 90 feet                          | Concentration, up to 10 minutes | V, S, M    |
 | [Wall of Water](https://dnd5e.wikidot.com/spell:wall-of-water)                                | _Evocation_     | 1 Action       | 60 feet                          | Concentration, up to 10 minutes | V, S, M    |
 | [Water Breathing](https://dnd5e.wikidot.com/spell:water-breathing)                            | _Transmutation_ | 1 Action _R_   | 30 feet                          | 24 hours                        | V, S, M    |
-
 ## 4th Level Wizard Spells
 
 | Spell Name                                                                                      | School            | Casting Time | Range    | Duration                        | Components |
@@ -346,7 +342,6 @@ tags:
 |[Wall of Force](https://dnd5e.wikidot.com/spell:wall-of-force)|_Evocation_|1 Action|120 feet|Concentration, up to 10 minutes|V, S, M|
 |[Wall of Light](https://dnd5e.wikidot.com/spell:wall-of-light)|_Evocation_|1 Action|120 feet|Concentration, up to 10 minutes|V, S, M|
 |[Wall of Stone](https://dnd5e.wikidot.com/spell:wall-of-stone)|_Evocation_|1 Action|120 feet|Concentration, up to 10 minutes|V, S, M|
-
 ## 6th Level Wizard Spells
 
 | Spell Name                                                                                   | School          | Casting Time   | Range                 | Duration                        | Components |
@@ -387,7 +382,6 @@ tags:
 | [Tenser's Transformation](https://dnd5e.wikidot.com/spell:tensers-transformation)            | _Transmutation_ | 1 Action       | Self                  | Concentration, up to 10 minutes | V, S, M    |
 | [True Seeing](https://dnd5e.wikidot.com/spell:true-seeing)                                   | _Divination_    | 1 Action       | Touch                 | 1 hour                          | V, S, M    |
 | [Wall of Ice](https://dnd5e.wikidot.com/spell:wall-of-ice)                                   | _Evocation_     | 1 Action       | 120 feet              | Concentration, up to 10 minutes | V, S, M    |
-
 ## 7th Level Wizard Spells
 
 |Spell Name|School|Casting Time|Range|Duration|Components|
@@ -416,7 +410,6 @@ tags:
 |[Teleport](https://dnd5e.wikidot.com/spell:teleport)|_Conjuration_|1 Action|10 feet|Instantaneous|V|
 |[Tether Essence](https://dnd5e.wikidot.com/spell:tether-essence)|_Necromancy D_|1 Action|60 feet|Concentration, up to 1 hour|V, S, M|
 |[Whirlwind](https://dnd5e.wikidot.com/spell:whirlwind)|_Evocation_|1 Action|300 feet|Concentration, up to 1 minute|V, M|
-
 ## 8th Level Wizard Spells
 
 | Spell Name                                                                                | School           | Casting Time | Range                        | Duration                        | Components |
@@ -440,7 +433,6 @@ tags:
 | [Reality Break](https://dnd5e.wikidot.com/spell:reality-break)                            | _Conjuration DC_ | 1 Action     | 60 feet                      | Concentration, up to 1 minute   | V, S, M    |
 | [Sunburst](https://dnd5e.wikidot.com/spell:sunburst)                                      | _Evocation_      | 1 Action     | 150 feet                     | Instantaneous                   | V, S, M    |
 | [Telepathy](https://dnd5e.wikidot.com/spell:telepathy)                                    | _Evocation_      | 1 Action     | Unlimited                    | 24 hours                        | V, S, M    |
-
 ## 9th Level Wizard Spells
 
 | Spell Name                                                             | School          | Casting Time   | Range      | Duration                        | Components |

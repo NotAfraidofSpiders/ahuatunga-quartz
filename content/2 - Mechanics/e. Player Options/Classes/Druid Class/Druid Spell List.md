@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Druid Class/Druid Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Druid Class/Druid Spell List
 created: 2025-12-03T00:48:21.535Z
 modified: 2026-04-23T01:45:26.280Z
 published: 2026-04-23T01:45:26.280Z
@@ -11,9 +11,7 @@ tags:
 ---
 
 # Druid Spells
-
 ## Cantrips
-
 - [[Spells#Control Flames|Control Flames]]
 - [[Spells#Control Flames|Create Bonfire]]
 - [[Spells#Druidcraft|Druidcraft]]
@@ -30,9 +28,7 @@ tags:
 - [[Spells#Resistance|Resistance]]
 - [[Spells#Shape Water|Shape Water]]
 - [[Spells#Shillelagh|Shillelagh]]
--
-
+- 
 ## 1st Level Spells
-
 - [[Spells#Thunderwave|Thunderwave]]
--
+- 

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/d. Dangers/Afflictions/Madness.md
+permalink: /2 - Mechanics/d. Dangers/Afflictions/Madness
 created: 2025-12-26T01:42:59.360Z
 modified: 2026-04-23T01:45:43.603Z
 published: 2026-04-23T01:45:43.603Z
@@ -11,20 +11,19 @@ tags:
 In a typical campaign, characters aren’t driven mad by the horrors they face and the carnage they inflict day after day, but sometimes the stress of being an adventurer can be too much to bear. If your campaign has a strong horror theme, you might want to use madness as a way to reinforce that theme, emphasizing the extraordinarily horrific nature of the threats the adventurers face.
 
 ## Going Mad
-
-Various magical effects can inflict madness on an otherwise stable mind. Certain spells, such as _[[Spells#Contact Other Plane|contact other plane]]_ and _[[Spells#Symbol|symbol]]_, can cause insanity, and you can use the madness rules here instead of the spell effects of those spells. [[Diseases]], [[Poisons|poisons]], and planar effects such as psychic wind or the howling winds of Pandemonium can all inflict madness. Some artifacts can also break the psyche of a character who uses or becomes attuned to them.
-
-Resisting a madness-inducing effect usually requires a Wisdom or Charisma [[Ability Scores#Saving Throws|saving throw]].
+Various magical effects can inflict madness on an otherwise stable mind. Certain spells, such as *[[Spells#Contact Other Plane|contact other plane]]* and *[[Spells#Symbol|symbol]]*, can cause insanity, and you can use the madness rules here instead of the spell effects of those spells. [[Diseases]], [[Poisons|poisons]], and planar effects such as psychic wind or the howling winds of Pandemonium can all inflict madness. Some artifacts can also break the psyche of a character who uses or becomes attuned to them.  
+  
+Resisting a madness-inducing effect usually requires a Wisdom or Charisma [[Ability Scores#Saving Throws|saving throw]].  
 
 ## Madness Effects
-
-Madness can be short-term, long-term, or indefinite. Most relatively mundane effects impose short-term madness, which lasts for just a few minutes. More horrific effects or cumulative effects can result in long-term or indefinite madness.
-
-A character afflicted with **short-term madness** is subjected to an effect from the Short-Term Madness table for 1d10 minutes.
-
-A character afflicted with **long-term madness** is subjected to an effect from the Long-Term Madness table for 1d10 × 10 hours.
-
-A character afflicted with **indefinite madness** gains a new character flaw from the Indefinite Madness table that lasts until cured.
+Madness can be short-term, long-term, or indefinite. Most relatively mundane effects impose short-term madness, which lasts for just a few minutes. More horrific effects or cumulative effects can result in long-term or indefinite madness.  
+  
+A character afflicted with **short-term madness** is subjected to an effect from the Short-Term Madness table for 1d10 minutes.  
+  
+A character afflicted with **long-term madness** is subjected to an effect from the Long-Term Madness table for 1d10 × 10 hours.  
+  
+A character afflicted with **indefinite madness** gains a new character flaw from the Indefinite Madness table that lasts until cured.  
+  
 
 ### Short-Term Madness
 
@@ -76,5 +75,4 @@ A character afflicted with **indefinite madness** gains a new character flaw fro
 |96–100|“I’ve discovered that I really like killing people.”|
 
 ## Curing Madness
-
-A _[[Spells#Calm Emotions|calm emotions]]_ spell can suppress the effects of madness, while a _[[Spells#Lesser Restoration|lesser restoration]]_ spell can rid a character of a short-term or long-term madness. Depending on the source of the madness, _[[Spells#Remove Curse|remove curse]]_ or _[[Spells#Dispel Evil and Good|dispel evil and good]]_ might also prove effective. A _[[Spells#Greater Restoration|greater restoration]]_ spell or more powerful magic is required to rid a character of indefinite madness.
+A *[[Spells#Calm Emotions|calm emotions]]* spell can suppress the effects of madness, while a *[[Spells#Lesser Restoration|lesser restoration]]* spell can rid a character of a short-term or long-term madness. Depending on the source of the madness, *[[Spells#Remove Curse|remove curse]]* or *[[Spells#Dispel Evil and Good|dispel evil and good]]* might also prove effective. A *[[Spells#Greater Restoration|greater restoration]]* spell or more powerful magic is required to rid a character of indefinite madness.

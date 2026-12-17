@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Bard Class/Bard Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Bard Class/Bard Spell List
 created: 2025-12-03T00:45:58.931Z
 modified: 2026-07-02T01:03:33.666Z
 published: 2026-07-02T01:03:33.666Z
@@ -11,7 +11,6 @@ tags:
 ---
 
 # Bard Spells
-
 ## Bard Cantrips
 
 | Spell Name                                    | School          | Casting Time | Range                | Duration                      | Components |
@@ -66,7 +65,6 @@ tags:
 | [[Spells#Unseen Servant\|Unseen Servant]]                     | _Conjuration_   | 1 Action [[Spellcasting Rules#Rituals\|(R)]] | 60 feet               | 1 hour                          | V, S, M    |
 
 ## 2nd-Level Bard Spells
-
 | Spell Name                                                    | School          | Casting Time                                 | Range               | Duration                        | Components |
 | ------------------------------------------------------------- | --------------- | -------------------------------------------- | ------------------- | ------------------------------- | ---------- |
 | [[Spells#Aid\|Aid]]                                           | _Abjuration_    | 1 Action                                     | 30 Feet             | 8 hours                         | V, S, M    |
@@ -104,7 +102,6 @@ tags:
 | [[Spells#Zone of Truth\|Zone of Truth]]                       | _Enchantment_   | 1 Action                                     | 60 feet             | 10 minutes                      | V, S       |
 
 ## 3rd-Level Bard Spells
-
 | Spell Name                                                                 | School          | Casting Time                                 | Range                            | Duration                        | Components |
 | -------------------------------------------------------------------------- | --------------- | -------------------------------------------- | -------------------------------- | ------------------------------- | ---------- |
 | [Antagonize](https://dnd5e.wikidot.com/spell:antagonize)                   | _Enchantment_   | 1 Action                                     | 30 feet                          | Instantaneous                   | V, S, M    |
@@ -135,7 +132,6 @@ tags:
 | [Tongues](https://dnd5e.wikidot.com/spell:tongues)                         | _Divination_    | 1 Action                                     | Touch                            | 1 hour                          | V, M       |
 
 ## 4th-Level Bard Spells
-
 | Spell Name                                                                                    | School          | Casting Time | Range    | Duration                      | Components |
 | --------------------------------------------------------------------------------------------- | --------------- | ------------ | -------- | ----------------------------- | ---------- |
 | [Charm Monster](https://dnd5e.wikidot.com/spell:charm-monster)                                | _Enchantment_   | 1 Action     | 30 feet  | 1 hour                        | V, S       |
@@ -153,7 +149,6 @@ tags:
 | [Raulothim's Psychic Lance (UA)](https://dnd5e.wikidot.com/spell:raulothims-psychic-lance-ua) | _Enchantment_   | 1 Action     | 120 feet | Instantaneous                 | V          |
 
 ## 5th-Level Bard Spells
-
 | Spell Name                                                                      | School          | Casting Time                                 | Range    | Duration                        | Components |
 | ------------------------------------------------------------------------------- | --------------- | -------------------------------------------- | -------- | ------------------------------- | ---------- |
 | [Animate Objects](https://dnd5e.wikidot.com/spell:animate-objects)              | _Transmutation_ | 1 Action                                     | 120 feet | Concentration, up to 1 minute   | V, S       |
@@ -177,7 +172,6 @@ tags:
 | [Teleportation Circle](https://dnd5e.wikidot.com/spell:teleportation-circle)    | _Conjuration_   | 1 Minute                                     | 10 feet  | 1 round                         | V, M       |
 
 ## 6th-Level Bard Spells
-
 | Spell Name                                                                            | School        | Casting Time | Range    | Duration                      | Components |
 | ------------------------------------------------------------------------------------- | ------------- | ------------ | -------- | ----------------------------- | ---------- |
 | [Eyebite](https://dnd5e.wikidot.com/spell:eyebite)                                    | _Necromancy_  | 1 Action     | Self     | Concentration, up to 1 minute | V, S       |
@@ -190,7 +184,6 @@ tags:
 | [True Seeing](https://dnd5e.wikidot.com/spell:true-seeing)                            | _Divination_  | 1 Action     | Touch    | 1 hour                        | V, S, M    |
 
 ## 7th-Level Bard Spells
-
 | Spell Name                                                                                              | School          | Casting Time | Range               | Duration                      | Components |
 | ------------------------------------------------------------------------------------------------------- | --------------- | ------------ | ------------------- | ----------------------------- | ---------- |
 | [Dream of the Blue Veil](https://dnd5e.wikidot.com/spell:dream-of-the-blue-veil)                        | _Conjuration_   | 10 minutes   | 20 feet             | 6 hours                       | V, S, M    |
@@ -207,7 +200,6 @@ tags:
 | [Teleport](https://dnd5e.wikidot.com/spell:teleport)                                                    | _Conjuration_   | 1 Action     | 10 feet             | Instantaneous                 | V          |
 
 ## 8th-Level Bard Spells
-
 | Spell Name                                                               | School          | Casting Time | Range    | Duration                    | Components |
 | ------------------------------------------------------------------------ | --------------- | ------------ | -------- | --------------------------- | ---------- |
 | [Antipathy/Sympathy](https://dnd5e.wikidot.com/spell:antipathy-sympathy) | _Enchantment_   | 1 Hour       | 60 feet  | 10 Days                     | V, S, M    |
@@ -218,7 +210,6 @@ tags:
 | [Power Word: Stun](https://dnd5e.wikidot.com/spell:power-word-stun)      | _Enchantment_   | 1 Action     | 60 feet  | Instantaneous               | V, S       |
 
 ## 9th-Level Bard Spells
-
 | Spell Name                                                          | School          | Casting Time | Range    | Duration                    | Components |
 | ------------------------------------------------------------------- | --------------- | ------------ | -------- | --------------------------- | ---------- |
 | [Foresight](https://dnd5e.wikidot.com/spell:foresight)              | _Divination_    | 1 Minute     | Touch    | 8 hours                     | V, S, M    |

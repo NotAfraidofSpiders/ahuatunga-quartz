@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Tying Knots.md
+permalink: /2 - Mechanics/a. General Rules/Tying Knots
 created: 2026-09-07T15:26:24.229Z
 modified: 2026-09-07T15:32:09.726Z
 published: 2026-09-07T15:32:09.726Z

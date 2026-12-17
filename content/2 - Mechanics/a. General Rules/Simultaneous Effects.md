@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Simultaneous Effects.md
+permalink: /2 - Mechanics/a. General Rules/Simultaneous Effects
 created: 2026-09-07T15:04:57.249Z
 modified: 2026-09-07T15:08:37.585Z
 published: 2026-09-07T15:08:37.585Z

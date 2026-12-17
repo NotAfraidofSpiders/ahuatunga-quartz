@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Sorcerer Class/Sorcerer.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Sorcerer Class/Sorcerer
 created: 2025-09-22T00:25:19.471Z
 modified: 2026-09-01T23:20:48.206Z
 published: 2026-09-01T23:20:48.206Z
@@ -10,7 +10,7 @@ tags:
   - Rules
 ---
 
-_You must have a [[Ability Scores#Charisma|Charisma]] score of 13 or higher in order to [[Character Advancement Rules#Multiclassing|multiclass]] in or out of this class._
+ _You must have a [[Ability Scores#Charisma|Charisma]] score of 13 or higher in order to [[Character Advancement Rules#Multiclassing|multiclass]] in or out of this class._
 
 # Sorcerer Progression Table
 
@@ -38,25 +38,21 @@ _You must have a [[Ability Scores#Charisma|Charisma]] score of 13 or higher in o
 | 20th  | +6          | 20             | [[Sorcerer#Sorcerous Restoration\|Sorcerous Restoration]]                                                                                            | 6              | 15           | 4   | 3   | 3   | 3   | 3   | 2   | 2   | 1   | 1   |
 
 # Class Features
-
 As a sorcerer, you gain the following class features.
 
 ### Hit Points
-
-**Hit Dice:** 1d6 per sorcerer level\
-**Hit Points at 1st Level:** 6 + your Constitution modifier\
+**Hit Dice:** 1d6 per sorcerer level  
+**Hit Points at 1st Level:** 6 + your Constitution modifier  
 **Hit Points at Higher Levels:** 1d6 (or 4) + your Constitution modifier per sorcerer level after 1st
 
 ### Proficiencies
-
-**Armor:** None\
-**Weapons:** [[Weapons#Dagger|Daggers]], [[Weapons#Dart|darts]], [[Weapons#Sling|slings]], [[Weapons#Quarterstaff|quarterstaffs]], [[Weapons#Light Crossbow|light crossbows]]\
-**Tools:** None\
-**Saving Throws:** [[Ability Scores#Saving Throws|Constitution, Charisma]]\
+**Armor:** None  
+**Weapons:** [[Weapons#Dagger|Daggers]], [[Weapons#Dart|darts]], [[Weapons#Sling|slings]], [[Weapons#Quarterstaff|quarterstaffs]], [[Weapons#Light Crossbow|light crossbows]]  
+**Tools:** None  
+**Saving Throws:** [[Ability Scores#Saving Throws|Constitution, Charisma]]  
 **Skills:** Choose two from [[Ability Scores#Skills|Arcana, Deception, Insight, Intimidation, Persuasion, and Religion]]
 
 ### Equipment
-
 You start with the following equipment, in addition to the equipment granted by your background:
 
 - (a) a [[Weapons#Light Crossbow|light crossbow]] and 20 [[Adventuring Gear#Ammunition Table|bolts]] or (b) any [[Weapon Rules#Weapons Table|simple weapon]]
@@ -65,25 +61,20 @@ You start with the following equipment, in addition to the equipment granted by 
 - Two [[Weapons#Dagger|daggers]]
 
 ## Spellcasting
-
 An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells.
 
 ### Cantrips
-
 At 1st level, you know four [[Spellcasting Rules#Cantrips|cantrips]] of your choice from the [[Sorcerer Spell List]]. You learn additional sorcerer cantrips of your choice at higher levels, as shown in the Cantrips Known column of the [[Sorcerer#Sorcerer Progression Table|Sorcerer table]].
 
 ### Spell Slots
-
 The [[Sorcerer#Sorcerer Progression Table|Sorcerer table]] shows how many [[Spellcasting Rules#Spell Slots|spell slots]] you have to cast your sorcerer spells of 1st level and higher. To cast one of these sorcerer spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a [[Resting Rules#Long Rest|long rest]].
 
 For example, if you know the 1st-level spell _[[Spells#Burning Hands|burning hands]]_ and have a 1st-level and a 2nd-level spell slot available, you can cast _[[Spells#Burning Hands|burning hands]]_ using either slot.
 
 #### Homebrew Revision
-
 In the Ahuatunga Campaign Setting, sorcerers use [[Spell Points Variant|spell points]] instead of spell slots. The number of cantrips and spells known remain unchanged
 
 ### Spells Known of 1st Level and Higher
-
 You know two 1st-level spells of your choice from the [[Sorcerer Spell List]].
 
 The Spells Known column of the [[Sorcerer#Sorcerer Progression Table|Sorcerer table]] shows when you learn more sorcerer spells of your choice. Each of these spells must be of a level for which you have [[Spellcasting Rules#Spell Slots|spell slots]]. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level.
@@ -91,7 +82,6 @@ The Spells Known column of the [[Sorcerer#Sorcerer Progression Table|Sorcerer ta
 Additionally, when you gain a level in this class, you can choose one of the sorcerer spells you know and replace it with another spell from the [[Sorcerer Spell List|sorcerer spell list]], which also must be of a level for which you have spell slots.
 
 ### Spellcasting Ability
-
 [[Ability Scores#Charisma|Charisma]] is your spellcasting ability for your sorcerer spells, since the power of your magic relies on your ability to project your will into the world. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the [[Ability Scores#Saving Throws|saving throw]] DC for a sorcerer spell you cast and when making an [[Spellcasting Rules#Attack Rolls|attack roll]] with one.
 
 **Spell save DC** = 8 + your [[Ability Scores#Proficiency Bonus|proficiency bonus]] + your [[Ability Scores#Ability Scores and Modifiers Table|Charisma modifier]]
@@ -99,11 +89,9 @@ Additionally, when you gain a level in this class, you can choose one of the sor
 **Spell attack modifier** = your [[Ability Scores#Proficiency Bonus|proficiency bonus]] + your [[Ability Scores#Ability Scores and Modifiers Table|Charisma modifier]]
 
 ### Spellcasting Focus
-
 You can use an [[Adventuring Gear#Arcane Focus|arcane focus]] as a [[Spellcasting Rules#Material (M)|spellcasting focus]] for your sorcerer spells.
 
 ## Sorcerous Origin
-
 Choose a sorcerous origin, which describes the source of your innate magical power. Your choice grants you features when you choose it at 1st level and again at 6th, 14th, and 18th level.
 
 | Origin                                                                                                             | Source                                                                                                                       |
@@ -135,21 +123,17 @@ Choose a sorcerous origin, which describes the source of your innate magical pow
 | [Stone Sorcery](https://dnd5e.wikidot.com/sorcerer:stone-sorcery-ua)                                               | [Unearthed Arcana 28 - Sorcerer](https://media.wizards.com/2017/dnd/downloads/26_UASorcererUA020617s.pdf)                    |
 
 ## Font of Magic
-
 At 2nd level, you tap into a deep wellspring of magic within yourself. This wellspring is represented by sorcery points, which allow you to create a variety of magical effects.
 
 - **Sorcery Points.** You have 2 sorcery points, and you gain more as you reach higher levels, as shown in the Sorcery Points column of the [[Sorcerer#Sorcerer Progression Table|Sorcerer table]]. You can never have more sorcery points than shown on the table for your level. You regain all spent sorcery points when you finish a [[Resting Rules#Long Rest|long rest]]. ^11190c
 
 ### Flexible Casting
-
 You can use your sorcery points to gain additional [[Spellcasting Rules#Spell Slots|spell slots]], or sacrifice spell slots to gain additional sorcery points. You learn other ways to use your sorcery points as you reach higher levels. ^93b269
 
 #### _Creating Spell Slots_ 
-
 You can transform unexpended sorcery points into one spell slot as a [[Combat Rules#Bonus Actions|bonus action]] on your turn. The [[Sorcerer#Creating Spell Slots Table|Creating Spell Slots table]] shows the cost of creating a spell slot of a given level. You can create spell slots no higher in level than 5th. Any spell slot you create with this feature vanishes when you finish a long rest. ^abe41a
 
 #### _Converting a Spell Slot to Sorcery Points._
-
 As a [[Combat Rules#Bonus Actions|bonus action]] on your turn, you can expend one spell slot and gain a number of sorcery points equal to the slot's level. ^0af3b1
 
 #### Creating Spell Slots Table
@@ -163,67 +147,53 @@ As a [[Combat Rules#Bonus Actions|bonus action]] on your turn, you can expend on
 | 5th              | 7                  |
 
 ## Metamagic
-
 At 3rd level, you gain the ability to twist your spells to suit your needs. You gain two of the following Metamagic options of your choice. You gain another one at 10th and 17th level.
 
 You can use only one Metamagic option on a spell when you cast it, unless otherwise noted.
 
 ### Careful Spell 
-
 When you cast a spell that forces other creatures to make a saving throw, you can protect some of those creatures from the spell's full force. To do so, you spend 1 sorcery point and choose a number of those creatures up to your Charisma modifier (minimum of one creature). A chosen creature automatically succeeds on its saving throw against the spell.
 
 ### Distant Spell 
-
 When you cast a spell that has a range of 5 feet or greater, you can spend 1 sorcery point to double the range of the spell.
 
 - When you cast a spell that has a range of touch, you can spend 1 sorcery point to make the range of the spell 30 feet.
 
 ### Empowered Spell
-
 When you roll damage for a spell, you can spend 1 sorcery point to reroll a number of the damage dice up to your Charisma modifier (minimum of one). You must use the new rolls.
 
 - You can use Empowered Spell even if you have already used a different Metamagic option during the casting of the spell.
 
 ### Extended Spell 
-
 When you cast a spell that has a duration of 1 minute or longer, you can spend 1 sorcery point to double its duration, to a maximum duration of 24 hours.
 
 ### Heightened Spell 
-
 When you cast a spell that forces a creature to make a saving throw to resist its effects, you can spend 3 sorcery points to give one target of the spell disadvantage on its first saving throw made against the spell.
 
 ### Quickened Spell 
-
 When you cast a spell that has a casting time of 1 action, you can spend 2 sorcery points to change the casting time to 1 bonus action for this casting.
 
 ### Seeking Spell 
-
 If you make an attack roll for a spell and miss, you can spend 2 sorcerer points to reroll the d20, and you must use the new roll.
 
 - You can use Seeking Spell even if you have already used a different Metamagic option during the casting of the spell.
 
 ### Seeking Spell (UA)
-
 When you cast a spell that requires you to make a spell attack roll or that forces a target to make a Dexterity saving throw, you can spend 1 sorcery point to ignore the effects of half- and three-quarters cover against targets of the spell.
 
 ### Subtle Spell 
-
 When you cast a spell, you can spend 1 sorcery point to cast it without any somatic or verbal components.
 
 ### Transmuted Spell 
-
 When you cast a spell that deals a type of damage from the following list, you can spend 1 sorcery point to change that damage type to one of the other listed types: acid, cold, fire, lightning, poison, thunder.
 
 ### Twinned Spell 
-
 When you cast a spell that targets only one creature and doesn't have a range of self, you can spend a number of sorcery points equal to the spell's level to target a second creature in range with the same spell (1 sorcery point if the spell is a cantrip). To be eligible, a spell must be incapable of targeting more than one creature at the spell's current level. For example, _[[Spells#Magic Missile|magic missile]]_ and _[[Spells#Scorching Ray|scorching ray]]_ aren't eligible, but _[[Spells#Ray of Frost|ray of frost]]_ and _[[Spells#Chromatic Orb|chromatic orb]]_ are.
 
 ## Ability Score Improvement
-
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 ## Sorcerous Versatility (Optional)
-
 When you reach a level in this class that grants the Ability Score Improvement feature, you can do one of the following, representing the magic within you flowing in new ways:
 
 - Replace one of the options you chose for the Metamagic feature with a different Metamagic option available to you.
@@ -231,9 +201,7 @@ When you reach a level in this class that grants the Ability Score Improvement f
 - Replace one cantrip you learned from this class' spellcasting feature with another cantrip from the sorcerer spell list.
 
 ## Magical Guidance (Optional)
-
 When you reach 5th level, you can tap into your inner wellspring of magic to try and conjure success from failure. When you make an ability check that fails, you can spend 1 sorcery point to reroll the d20, and you must use the new roll, potentially turning the failure into a success.
 
 ## Sorcerous Restoration
-
 At 20th level, you regain 4 expended sorcery points whenever you finish a short rest.

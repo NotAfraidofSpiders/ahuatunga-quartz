@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Warlock Class/Warlock Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Warlock Class/Warlock Spell List
 created: 2025-12-03T00:53:03.707Z
 modified: 2026-04-23T01:46:36.061Z
 published: 2026-04-23T01:46:36.061Z
@@ -11,9 +11,7 @@ tags:
 ---
 
 # Warlock Spells
-
 ## Cantrips
-
 - [[Spells#Booming Blade|Booming Blade (Optional)]]
 - [[Spells#Chill Touch|Chill Touch]]
 - [[Spells#Create Bonfire|Create Bonfire]]

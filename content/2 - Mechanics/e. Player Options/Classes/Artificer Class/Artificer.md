@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Artificer Class/Artificer.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Artificer Class/Artificer
 created: 2025-09-22T00:25:18.995Z
 modified: 2026-12-07T12:22:44.622Z
 published: 2026-12-07T12:22:44.622Z
@@ -36,27 +36,22 @@ _You must have an Intelligence score of 13 or higher in order to multiclass in o
 | 18th  | +6                | Magic Item Master                                | 12              | 6             | 4              | 4   | 3   | 3   | 3   | 1   |     |
 | 19th  | +6                | Ability Score Improvement                        | 12              | 6             | 4              | 4   | 3   | 3   | 3   | 2   |     |
 | 20th  | +6                | Soul of Artifice                                 | 12              | 6             | 4              | 4   | 3   | 3   | 3   | 2   |     |
-
 # Class Features
-
 As an artificer, you gain the following class features.
 
 ### Hit Points
-
-**Hit Dice:** 1d8 per artificer level\
-**Hit Points at 1st Level:** 8 + your Constitution modifier\
+**Hit Dice:** 1d8 per artificer level  
+**Hit Points at 1st Level:** 8 + your Constitution modifier  
 **Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per artificer level after 1st
 
 ### Proficiencies
-
-**Armor:** Light armor, medium armor, shields\
-**Weapons:** Simple weapons\
-**Tools:** Thieves’ tools, tinker’s tools, one type of artisan’s tools of your choice\
-**Saving Throws:** Constitution, Intelligence\
+**Armor:** Light armor, medium armor, shields  
+**Weapons:** Simple weapons  
+**Tools:** Thieves’ tools, tinker’s tools, one type of artisan’s tools of your choice  
+**Saving Throws:** Constitution, Intelligence  
 **Skills:** Choose two from Arcana, History, Investigation, Medicine, Nature, Perception, Sleight of Hand
 
 ### Equipment
-
 You start with the following equipment, in addition to the equipment granted by your background:
 
 - any two simple weapons
@@ -67,11 +62,9 @@ You start with the following equipment, in addition to the equipment granted by 
 Alternatively, you may start with 5d4x10 starting gold
 
 ### Optional Rule: Firearm Proficiency
-
-The secrets of gunpowder weapons have been discovered in various corners of the D\&D multiverse. If your Dungeon Master uses the rules on firearms in the _Dungeon Master's Guide_ and your artificer has been exposed to the operation of such weapons, your artificer is proficient with them.
+The secrets of gunpowder weapons have been discovered in various corners of the D&D multiverse. If your Dungeon Master uses the rules on firearms in the _Dungeon Master's Guide_ and your artificer has been exposed to the operation of such weapons, your artificer is proficient with them.
 
 ## Magical Tinkering
-
 At 1st level, you've learned how to invest a spark of magic into mundane objects. To use this ability, you must have thieves' tools or artisan's tools in hand. You then touch a Tiny nonmagical object as an action and give it one of the following magical properties of your choice:
 
 - The object sheds bright light in a 5-foot radius and dim light for an additional 5 feet.
@@ -87,21 +80,17 @@ The chosen property lasts indefinitely. As an action, you can touch the object a
 You can bestow magic on multiple objects, touching one object each time you use this feature, though a single object can only bear one property at a time. The maximum number of objects you can affect with this feature at one time is equal to your Intelligence modifier (minimum of one object). If you try to exceed your maximum, the oldest property immediately ends, and then the new property applies.
 
 ## Spellcasting
-
 You've studied the workings of magic and how to cast spells, channeling the magic through objects. To observers, you don't appear to be casting spells in a conventional way; you appear to produce wonders from mundane items and outlandish inventions.
 
 ### Tools Required
-
 You produce your artificer spell effects through your tools. You must have a spellcasting focus - specifically thieves' tools or some kind of artisan's tool - in hand when you cast any spell with this Spellcasting feature (meaning the spell has an "M" component when you cast it). You must be proficient with the tool to use it in this way. See the equipment chapter in the Player's Handbook for descriptions of these tools.
 
 After you gain the Infuse Item feature at 2nd level, you can also use any item bearing one of your infusions as a spellcasting focus.
 
 ### Cantrips (0-Level Spells)
-
 At 1st level, you know two cantrips of your choice from the [[Artificer Spell List]]. At higher levels, you learn additional artificer cantrips of your choice, as shown in the Cantrips Known column of the Artificer table.
 
 When you gain a level in this class, you can replace one of the artificer cantrips you know with another cantrip from the [[Artificer Spell List]].
-
 ### Preparing and Casting Spells
 
 The Artificer table shows how many spell slots you have to cast your artificer spells. To cast one of your artificer spells of 1st level or higher, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.
@@ -113,7 +102,6 @@ For example, if you are a 5th-level artificer, you have four 1st-level and two 2
 You can change your list of prepared spells when you finish a long rest. Preparing a new list of artificer spells requires time spent tinkering with your spellcasting focuses: at least 1 minute per spell level for each spell on your list.
 
 ### Spellcasting Ability
-
 Intelligence is your spellcasting ability for your artificer spells; your understanding of the theory behind magic allows you to wield these spells with superior skill. You use your Intelligence whenever an artificer spell refers to your spellcasting ability. In addition, you use your Intelligence modifier when setting the saving throw DC for an artificer spell you cast and when making an attack roll with one.
 
 **Spell save DC** = 8 + your proficiency bonus + your Intelligence modifier
@@ -121,21 +109,17 @@ Intelligence is your spellcasting ability for your artificer spells; your unders
 **Spell attack modifier** = your proficiency bonus + your Intelligence modifier
 
 ### Ritual Casting
-
 You can cast an artificer spell as a ritual if that spell has the ritual tag and you have the spell prepared.
 
 ## Infuse Item
-
 At 2nd level, you've gained the ability to imbue mundane items with certain magical infusions, turning those objects into magic items.
 
 ### Infusions Known
-
 When you gain this feature, pick four [[Artificer Infusions|artificer infusions]] to learn. You learn additional infusions of your choice when you reach certain levels in this class, as shown in the Infusions Known column of the Artificer table.
 
 Whenever you gain a level in this class, you can replace one of the artificer infusions you learned with a new one.
 
 ### Infusing an Item
-
 Whenever you finish a long rest, you can touch a nonmagical object and imbue it with one of your artificer infusions, turning it into a magic item. An infusion works on only certain kinds of objects, as specified in the infusion's description. If the item requires attunement, you can attune yourself to it the instant you infuse the item. If you decide to attune to the item later, you must do so using the normal process for attunement (see the attunement rules in the _Dungeon Master's Guide_).
 
 Your infusion remains in an item indefinitely, but when you die, the infusion vanishes after a number of days equal to your Intelligence modifier (minimum of 1 day). The infusion also vanishes if you replace your knowledge of the infusion.
@@ -145,7 +129,6 @@ You can infuse more than one nonmagical object at the end of a long rest; the ma
 If an infusion ends on an item that contains other things, like a bag of holding, its contents harmlessly appear in and around its space.
 
 ## Artificer Specialist
-
 At 3rd level, you choose the type of specialist you are. Your choice grants you features at 5th level and again at 9th and 15th level.
 
 | Specialty                                                       | Source                                                                                                                |
@@ -157,27 +140,21 @@ At 3rd level, you choose the type of specialist you are. Your choice grants you 
 | Archived Unearthed Arcana                                       |                                                                                                                       |
 | [Archivist](http://dnd5e.wikidot.com/artificer:archivist-ua)    | [Unearthed Arcana 58 - Artificer](https://media.wizards.com/2019/dnd/downloads/UA-Artificer2-2019.pdf)                |
 | [Armorer](http://dnd5e.wikidot.com/artificer:armorer-ua)        | [Unearthed Arcana 69 - Subclasses, Part 3](https://media.wizards.com/2020/dnd/downloads/UA2020-Subclasses03_0224.pdf) |
-
 ## The Right Tool for the Job
-
 At 3rd level, you've learned how to produce exactly the tool you need: with thieves' tools or artisan's tools in hand, you can magically create one set of artisan's tools in an unoccupied space within 5 feet of you. This creation requires 1 hour of uninterrupted work, which can coincide with a short or long rest. Though the product of magic, the tools are nonmagical, and they vanish when you use this feature again.
 
 ## Ability Score Improvement
-
 When you reach 4th level, 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 ## Tool Expertise
-
 At 6th level, your proficiency bonus is now doubled for any ability check you make that uses your proficiency with a tool.
 
 ## Flash of Genius
-
 At 7th level, you've gained the ability to come up with solutions under pressure. When you or another creature you can see within 30 feet of you makes an ability check or a saving throw, you can use your reaction to add your Intelligence modifier to the roll.
 
 You can use this feature a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a long rest.
 
 ## Magic Item Adept
-
 When you reach 10th level, you achieve a profound understanding of how to use and make magic items:
 
 - You can attune to up to four magic items at once.
@@ -185,13 +162,11 @@ When you reach 10th level, you achieve a profound understanding of how to use an
 - If you craft a magic item with a rarity of common or uncommon, it takes you a quarter of the normal time, and it costs you half as much of the usual gold.
 
 ## Spell-Storing Item
-
 At 11th level, you can now store a spell in an object. Whenever you finish a long rest, you can touch one simple or martial weapon or one item that you can use as a spellcasting focus, and you store a spell in it, choosing a 1st- or 2nd-level spell from the [artificer spell list](http://dnd5e.wikidot.com/spells:artificer) that requires 1 action to cast (you needn't have it prepared).
 
 While holding the object, a creature can take an action to produce the spell's effect from it, using your spellcasting ability modifier. If the spell requires concentration, the creature must concentrate. The spell stays in the object until it's been used a number of times equal to twice your Intelligence modifier (minimum of twice) or until you use this feature again to store a spell in an object.
 
 ## Magic Item Savant
-
 At 14th level, your skill with magic items deepens more:
 
 - You can attune to up to five magic items at once.
@@ -199,11 +174,9 @@ At 14th level, your skill with magic items deepens more:
 - You ignore all class, race, spell and level requirements on attuning to or using a magic item.
 
 ## Magic Item Master
-
 Starting at 18th level, you can attune up to six magic items at once.
 
 ## Soul of Artifice
-
 At 20th level, you develop a mystical connection to your magic items, which you can draw on for protection:
 
 - You gain a +1 bonus to all saving throws per magic item you are currently attuned to.

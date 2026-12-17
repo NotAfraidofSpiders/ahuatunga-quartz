@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Spellcasting/Spell Points Variant.md
+permalink: /2 - Mechanics/a. General Rules/Spellcasting/Spell Points Variant
 created: 2026-04-08T14:14:33.686Z
 modified: 2026-04-23T01:46:27.611Z
 published: 2026-04-23T01:46:27.611Z
@@ -9,8 +9,7 @@ tags:
 ---
 
 # Another Way of Casting Spells
-
-With this variant system, a character who has the Spellcasting feature uses _spell points_ instead [[Spellcasting Rules#Spell Slots|spell slots]] to fuel [[Spellcasting Rules#What Is a Spell?|spells]]. Spell points give a caster more flexibility, at the cost of greater complexity.
+With this variant system, a character who has the Spellcasting feature uses *spell points* instead [[Spellcasting Rules#Spell Slots|spell slots]] to fuel [[Spellcasting Rules#What Is a Spell?|spells]]. Spell points give a caster more flexibility, at the cost of greater complexity.
 
 In this variant, each spell has a point cost based on its [[Spellcasting Rules#Spell Level|level]]. The Spell Point Cost table summarizes the cost in spell points of slots from 1st to 9th level. Cantrips don't require slots and therefore don't require spell points.
 
@@ -20,7 +19,7 @@ Spells of 6th level and higher are particularly taxing to cast. You can use spel
 
 The number of spell points you have to spend is based on your level as a spellcaster, as shown in the Spell Points by Level table. Your level also determines the maximum-level spell slot you can create. Even though you might have enough points to create a slot above this maximum, you can't do so.
 
-The Spell Points by Level table applies to [[Bard|bards]], [[Cleric|clerics]], [[Druid|druids]], [[Sorcerer|sorcerers]], and [[Wizard|wizards]]. For a [[Paladin|paladin]] or [[Ranger|ranger]], halve the character's level in that class and then consult the table. For a [[Fighter|fighter]] (Eldritch Knight) or [[Rogue|rogue]] (Arcane Trickster), divide the character's level in that class by three.
+The Spell Points by Level table applies to [[Bard|bards]], [[Cleric|clerics]], [[Druid|druids]], [[Sorcerer|sorcerers]], and [[Wizard|wizards]]. For a [[Paladin|paladin]] or [[Ranger|ranger]], halve the character's level in that class and then consult the table. For a [[Fighter|fighter]] (Eldritch Knight) or [[Rogue|rogue]] (Arcane Trickster), divide the character's level in that class by three. 
 
 _For an [[Artificer]], halve your level in the artificer class to to determine your available spell points._
 
@@ -39,8 +38,8 @@ This system can be applied to monsters that cast spells using spell slots, but i
 | 7th         | 10         |
 | 8th         | 11         |
 | 9th         | 13         |
-
 ## Spell Points by Level
+
 
 | Character Level | Spell Points | Max Spell Level |
 | --------------- | ------------ | --------------- |
@@ -64,3 +63,4 @@ This system can be applied to monsters that cast spells using spell slots, but i
 | 18th            | 114          | 9th             |
 | 19th            | 123          | 9th             |
 | 20th            | 133          | 9th             |
+

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Magic Item Rules.md
+permalink: /2 - Mechanics/a. General Rules/Magic Item Rules
 created: 2025-12-15T21:52:32.146Z
 modified: 2026-04-23T01:45:44.935Z
 published: 2026-04-23T01:45:44.935Z

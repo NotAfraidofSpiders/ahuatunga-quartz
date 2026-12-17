@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Monk Class (5.5e 2024)/Monk (5.5e 2024).md
+permalink: /2 - Mechanics/e. Player Options/Classes/Monk Class (5.5e 2024)/Monk (5.5e 2024)
 created: 2026-11-09T03:55:25.907Z
 modified: 2026-11-09T05:18:46.991Z
 published: 2026-11-09T05:18:46.991Z
@@ -31,17 +31,14 @@ Monks generally view adventures as tests of their physical and mental developmen
 # Becoming a Monk…
 
 ## As a Level 1 Character
-
 - Gain all the traits in the Core Monk Traits table.
 - Gain the Monk’s level 1 features, which are listed in the Monk Features table.
 
 ## As a Multiclass Monk
-
 - Gain the Hit Point Die trait from the Core Monk Traits table.
 - Gain the Monk’s level 1 features, which are listed in the Monk Features table.
 
 # Monk Class Features
-
 ### Monk Features (Part A)
 
 | Level | Proficiency Bonus | Class Features                                                                                                                                                                                    |
@@ -95,7 +92,6 @@ Monks generally view adventures as tests of their physical and mental developmen
 As a Monk, you gain the following class features when you reach the specified Monk levels. These features are listed in the Monk Features table.
 
 ### Level 1: Martial Arts
-
 Your practice of martial arts gives you mastery of combat styles that use your [[Combat Rules#Unarmed strike|Unarmed Strike]] and Monk weapons, which are the following:
 
 - [[Weapon Rules#Weapons Table|Simple Melee weapons]]
@@ -104,29 +100,23 @@ Your practice of martial arts gives you mastery of combat styles that use your [
 You gain the following benefits while you are unarmed or wielding only Monk weapons and you aren’t wearing armor or wielding a Shield.
 
 #### Bonus Unarmed Strike.
-
 You can make an Unarmed Strike as a [[Combat Rules#Bonus Actions|bonus action]].
 
 #### Martial Arts Die
-
 You can roll 1d6 in place of the normal damage of your [[Combat Rules#Unarmed strike|Unarmed Strike]] or Monk weapons. This die changes as you gain Monk levels, as shown in the Martial Arts column of the [[Monk (5.5e 2024)#Monk Features (Part B)|Monk Features table]].
 
-#### Dexterous Attacks.
-
+#### Dexterous Attacks. 
 You can use your [[Ability Scores#Dexterity|Dexterity]] modifier instead of your [[Ability Scores#Strength|Strength]] modifier for the attack and damage rolls of your Unarmed Strikes and Monk weapons. In addition, when you use the [[Combat Rules#Grappling|Grapple]] or [[Combat Rules#Shoving a Creature|Shove]] option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.
 
 ###### 2014/2024 Conflicting ruling
-
 Use [[Ability Scores#Variant Skills with Different Abilities|dexterity (Athletics) checks]] instead of strength for grappling and shoving.
 
 The rules on grappling and shoving are very slightly different between 5e and 5.5e. In the 2024 rules, grappling and shoving are variations of unarmed strikes which replace an attack in combat. The target then makes a strength or dexterity save determined by the attackers strength score. They are exactly the same in 5e, except that the attacker makes a contested athletics check vs. an athletics or acrobatics check from the target. I think the reason behind this change was to speed up combat, however, I enjoy the tension and excitement contested checks add to the game. For the Ahuatunga campaign setting I will use the 2014 grappling rules, however, Dexterous Attacks will let you use dexterity (Athletics) checks instead of strength for grappling and shoving.
 
 ### Level 1: Unarmored Defense
-
 While you aren’t wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.
 
 ### Level 2: Monk’s Focus
-
 Your focus and martial training allow you to harness a well of extraordinary energy within yourself. This energy is represented by Focus Points. Your Monk level determines the number of points you have, as shown in the Focus Points column of the [[Monk (5.5e 2024)#Monk Features (Part B)|Monk Features table]].
 
 You can expend these points to enhance or fuel certain Monk features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind, each of which is detailed below.
@@ -135,36 +125,29 @@ When you expend a Focus Point, it is unavailable until you finish a [[Resting Ru
 
 Some features that use Focus Points require your target to make a [[Ability Scores#Saving Throws|saving throws]]. The save DC equals 8 plus your Wisdom modifier and [[Ability Scores#Proficiency Bonus|proficiency bonus]].
 
-#### Flurry of Blows.
-
+#### Flurry of Blows. 
 You can expend 1 Focus Point to make two Unarmed Strikes as a [[Combat Rules#Bonus Actions|bonus action]].
 
-#### Patient Defense.
-
+#### Patient Defense. 
 You can take the [[Combat Rules#Disengage|Disengage]] action as a [[Combat Rules#Bonus Actions|bonus action]]. Alternatively, you can expend 1 Focus Point to take both the [[Combat Rules#Disengage|Disengage]] and the [[Combat Rules#Dodge|Dodge]] actions as a Bonus Action.
 
 #### Step of the Wind.
-
 You can take the [[Combat Rules#Dash|Dash]] action as a [[Combat Rules#Bonus Actions|bonus action]]. Alternatively, you can expend 1 Focus Point to take both the [[Combat Rules#Disengage|Disengage]] and Dash actions as a Bonus Action, and your [[Movement Rules#Jumping|jump distance]] is doubled for the turn.
 
 ### Level 2: Unarmored Movement
-
 Your [[Movement Rules#Speed|speed]] increases by 10 feet while you aren’t wearing armor or wielding a Shield. This bonus increases when you reach certain Monk levels, as shown on the [[Monk (5.5e 2024)#Monk Features (Part B)|Monk Features table]].
 
 ### Level 2: Uncanny Metabolism
-
 When you roll [[Combat Rules#Initiative|Initiative]], you can regain all expended [[Monk (5.5e 2024)#Level 2 Monk’s Focus|Focus Points]]. When you do so, roll your [[Monk (5.5e 2024)#Martial Arts Die|Martial Arts die]], and regain a number of Hit Points equal to your Monk level plus the number rolled.
 
 Once you use this feature, you can’t use it again until you finish a [[Resting Rules#Long Rest|long rest]].
 
 ### Level 3: Deflect Attacks
-
 When an attack roll hits you and its damage includes Bludgeoning, Piercing, or Slashing damage, you can take a [[Combat Rules#Reactions|Reaction]] to reduce the attack’s total damage against you. The reduction equals 1d10 plus your Dexterity modifier and Monk level.
 
 If you reduce the damage to 0, you can expend 1 [[Monk (5.5e 2024)#Level 2 Monk’s Focus|Focus Point]] to redirect some of the attack’s force. If you do so, choose a creature you can see within 5 feet of yourself if the attack was a melee attack or a creature you can see within 60 feet of yourself that isn’t behind [[Combat Rules#Cover|Total Cover]] if the attack was a ranged attack. That creature must succeed on a Dexterity saving throw or take damage equal to two rolls of your [[Monk (5.5e 2024)#Martial Arts Die|Martial Arts die]] plus your Dexterity modifier. The damage is the same type dealt by the attack.
 
 ### Level 3: Monk Subclass
-
 You gain a Monk subclass of your choice. The Warrior of Mercy, Warrior of Shadow, Warrior of the Elements, and Warrior of the Open Hand subclasses are detailed after this class’s description. A subclass is a specialization that grants you features at certain Monk levels. For the rest of your career, you gain each of your subclass’s features that are of your Monk level or lower.
 
 ##### Monk Subclasses
@@ -179,85 +162,66 @@ You gain a Monk subclass of your choice. The Warrior of Mercy, Warrior of Shadow
 | [Warrior of the Open Hand](https://dnd2024.wikidot.com/monk:warrior-of-the-open-hand)     |
 
 ### Level 4: Ability Score Improvement
-
 You gain the [Ability Score Improvement feat](https://dnd2024.wikidot.com/feat:ability-score-improvement) or another feat of your choice for which you qualify. You gain this feature again at Monk levels 8, 12, and 16.
 
 ### Level 4: Slow Fall
-
 You can take a [[Combat Rules#Reactions|Reaction]] when you [[Environment Rules#Falling|fall]] to reduce any damage you take from the fall by an amount equal to five times your Monk level.
 
 ### Level 5: Extra Attack
-
 You can attack twice instead of once whenever you take the [[Combat Rules#Attack|Attack action]] on your turn.
 
 ### Level 5: Stunning Strike
-
 Once per turn when you hit a creature with a [[Monk (5.5e 2024)#Level 1 Martial Arts|Monk weapon]] or an [[Monk (5.5e 2024)#Dexterous Attacks.|Unarmed Strike]], you can expend 1 [[Monk (5.5e 2024)#Level 2 Monk’s Focus|Focus Point]] to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the [[Conditions#Stunned|Stunned condition]] until the start of your next turn. On a successful save, the target’s [[Movement Rules#Speed|Speed]] is halved until the start of your next turn, and the next attack roll made against the target before then has [[Ability Scores#Advantage and Disadvantage|advantage]].
 
 ###### 2014/2024 Interpretation
-
-I'm going to allow you  to attempt a stunning strike after successfully [[Monk (5.5e 2024)#Dexterous Attacks.|grappling or shoving]] a creature.
+I'm going to allow you  to attempt a stunning strike after successfully [[Monk (5.5e 2024)#Dexterous Attacks.|grappling or shoving]] a creature. 
 
 I don't believe this ability was intended to work that way since it specifies hitting the creature, I just think it'll allow for some fun combat sequences and I'd like to let you be creative.
 
 ### Level 6: Empowered Strikes
-
 Whenever you deal damage with your [[Monk (5.5e 2024)#Dexterous Attacks.|Unarmed Strike]], it can deal your choice of Force damage or its normal damage type.
 
 ### Level 7: Evasion
-
 When you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.
 
 You don’t benefit from this feature if you have the [[Conditions#Incapacitated|Incapacitated condition]].
 
 ### Level 9: Acrobatic Movement
-
 While you aren’t wearing armor or wielding a Shield, you gain the ability to move along vertical surfaces and across liquids on your turn without [[Environment Rules#Falling|falling]] during the movement.
 
 ### Level 10: Heightened Focus
-
 Your [[Monk (5.5e 2024)#Flurry of Blows.|Flurry of Blows]], [[Monk (5.5e 2024)#Patient Defense.|Patient Defense]], and [[Monk (5.5e 2024)#Step of the Wind.|Step of the Wind]] gain the following benefits.
 
 #### Flurry of Blows.
-
 You can expend 1 Focus Point to use [[Monk (5.5e 2024)#Level 2 Monk’s Focus#Flurry of Blows|Flurry of Blows]] and make three Unarmed Strikes with it instead of two.
 
 #### Patient Defense.
-
 When you expend a Focus Point to use [[Monk (5.5e 2024)#Level 2 Monk’s Focus#Patient Defense|Patient Defense]], you gain a number of [[Combat Rules#Temporary Hit Points|Temporary Hit Points]] equal to two rolls of your [[Monk (5.5e 2024)#Martial Arts Die|Martial Arts die]].
 
-#### Step of the Wind.
-
+#### Step of the Wind. 
 When you expend a Focus Point to use [[Monk (5.5e 2024)#Level 2 Monk’s Focus#Step of the Wind|Step of the Wind]], you can choose a willing creature within 5 feet of yourself that is [[Combat Rules#Size Category Table|Large or smaller]]. You move the creature with you until the end of your turn. The creature’s movement doesn’t provoke [[Combat Rules#Opportunity Attacks|Opportunity Attacks]].
 
 ### Level 10: Self-Restoration
-
 Through sheer force of will, you can remove one of the following conditions from yourself at the end of each of your turns: [[Conditions#Charmed|Charmed]], [[Conditions#Frightened|Frightened]], or [[Conditions#Poisoned|Poisoned]].
 
 In addition, forgoing food and drink doesn’t give you levels of [[Conditions#Exhaustion|Exhaustion]].
 
 ### Level 13: Deflect Energy
-
 You can now use your [[Monk (5.5e 2024)#Level 3 Deflect Attacks|Deflect Attacks]] feature against attacks that deal any damage type, not just Bludgeoning, Piercing, or Slashing.
 
 ### Level 14: Disciplined Survivor
-
 Your physical and mental discipline grant you proficiency in all saving throws.
 
 Additionally, whenever you make a saving throw and fail, you can expend 1 Focus Point to reroll it, and you must use the new roll.
 
 ### Level 15: Perfect Focus
-
 When you roll [[Combat Rules#Initiative|Initiative]] and don’t use [[Monk (5.5e 2024)#Level 2 Uncanny Metabolism|Uncanny Metabolism]], you regain expended Focus Points until you have 4 if you have 3 or fewer.
 
 ### Level 18: Superior Defense
-
 At the start of your turn, you can expend 3 Focus Points to bolster yourself against harm for 1 minute or until you have the [[Conditions#Incapacitated|Incapacitated condition]]. During that time, you have [[Combat Rules#Damage Resistance and Vulnerability|Resistance]] to all damage except Force damage.
 
 ### Level 19: Epic Boon
-
 You gain an [Epic Boon feat](https://dnd2024.wikidot.com/feat:all) or another feat of your choice for which you qualify. [Boon of Irresistible Offense](https://dnd2024.wikidot.com/feat:boon-of-irresistible-offense) is recommended.
 
 ### Level 20: Body and Mind
-
 You have developed your body and mind to new heights. Your Dexterity and Wisdom scores increase by 4, to a maximum of 25.

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /5 - Lore/Culture/Calendar.md
+permalink: /5 - Lore/Culture/Calendar
 created: 2025-09-22T00:24:56.848Z
 modified: 2026-04-23T01:47:14.686Z
 published: 2026-04-23T01:47:14.686Z
@@ -11,19 +11,15 @@ tags:
 ---
 
 # The Ahuatungan Calendar
-
 The system of chronicling time on the island.
 
 ## A Quick Overview:
-
 The Ahuatungan calendar is broken up into six seasons, each of which has two months. This makes for a total of 12 months in a year. Each month consists of three twelve-day weeks, for a total of 36 days a month. Each season is seventy-two days and each year is 432 days.
 
 # Weeks
-
 The Ahuatungan calendar uses twelve-day weeks. Each day of the week contains the suffix "-henga," the [[Ahuatungan Language|Ahuatungan]] word for day. The week starts on Mohenga (Mo) and ends on Ahuahenga (Ahu), the sacred day.
 
 ## Days of the week
-
 The days of the week, and their abbreviations are listed in order below:
 
 | Day of the Week | Name      | Abbreviation |
@@ -78,3 +74,5 @@ The days of the week, and their abbreviations are listed in order below:
 ### Month of Echoes
 
 ### Month of Tremors
+
+

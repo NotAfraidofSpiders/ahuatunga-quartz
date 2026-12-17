@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Class Index.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Class Index
 created: 2026-04-24T17:37:59.598Z
 modified: 2026-11-09T04:13:04.728Z
 published: 2026-11-09T04:13:04.728Z
@@ -8,6 +8,7 @@ tags:
   - web-utils
   - PlayerOption
 ---
+
 
 | Class            | Spell List                               | Primary Ability Score                                               | Secondary Ability Score                                            |
 | ---------------- | ---------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------ |

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Artificer Class/Artificer Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Artificer Class/Artificer Spell List
 created: 2025-12-03T00:44:27.488Z
 modified: 2026-04-23T01:44:38.815Z
 published: 2026-04-23T01:44:38.815Z
@@ -11,9 +11,7 @@ tags:
 ---
 
 # Artificer Spells
-
 ## Cantrips
-
 - [[Spells#Acid Splash|Acid Splash]]
 - [[Spells#Booming Blade|Booming Blade]]
 - [[Spells#Create Bonfire|Create Bonfire]]
@@ -34,4 +32,4 @@ tags:
 - [[Spells#Resistance|Resistance]]
 - [[Spells#Shocking Grasp|Shocking Grasp]]
 - [[Spells#Spare the Dying|Spare the Dying]]
--
+- 

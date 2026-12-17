@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Lineages/Iwi/Takoto Kau.md
+permalink: /2 - Mechanics/e. Player Options/Lineages/Iwi/Takoto Kau
 created: 2025-09-22T00:25:18.838Z
 modified: 2026-04-23T01:48:08.448Z
 published: 2026-04-23T01:48:08.448Z
@@ -9,8 +9,6 @@ tags:
   - lineage
 ---
 
-_Some [[Iwi Lineage|iwi]] lack any sort of elemental gift. These iwi are sometimes referred to as “Takoto Kau.” The term is often used as an insult, though iwi who lack elemental prowess most often make up for it with determination and skill._
-
+*Some [[Iwi Lineage|iwi]] lack any sort of elemental gift. These iwi are sometimes referred to as “Takoto Kau.” The term is often used as an insult, though iwi who lack elemental prowess most often make up for it with determination and skill.*
 ## A Diverse Island
-
 While it is encouraged for you to use the one of the lineages above, if you would really like to use a lineage from another source, replace the Age and Size of that lineage with the iwi age and size, and use the remaining traits of the lineage you chose.

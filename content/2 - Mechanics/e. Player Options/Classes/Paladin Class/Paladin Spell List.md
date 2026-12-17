@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Paladin Class/Paladin Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Paladin Class/Paladin Spell List
 created: 2025-12-03T00:51:03.603Z
 modified: 2026-04-23T01:46:20.844Z
 published: 2026-04-23T01:46:20.844Z
@@ -11,5 +11,4 @@ tags:
 ---
 
 # Paladin Spells
-
 ## 1st-Level Spells

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/c. Items/Magic/Wondrous Items/Windsong Dragonfly Flute.md
+permalink: /2 - Mechanics/c. Items/Magic/Wondrous Items/Windsong Dragonfly Flute
 created: 2026-12-11T13:35:44.004Z
 modified: 2026-12-11T13:40:42.686Z
 published: 2026-12-11T13:40:42.686Z
@@ -10,7 +10,7 @@ tags:
   - Homebrew
 ---
 
-_Wondrous Item, Rare_
+*Wondrous Item, Rare*
 
 Playing this flute conjures six illusory dragonflies, which flit around you.
 

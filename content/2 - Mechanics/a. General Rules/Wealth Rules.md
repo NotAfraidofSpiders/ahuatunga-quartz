@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/a. General Rules/Wealth Rules.md
+permalink: /2 - Mechanics/a. General Rules/Wealth Rules
 created: 2025-12-28T23:07:08.357Z
 modified: 2026-10-25T06:51:47.191Z
 published: 2026-10-25T06:51:47.191Z
@@ -10,8 +10,7 @@ tags:
 ---
 
 # Wealth
-
-Wealth appears in many forms in a D\&D world. Coins, gemstones, trade goods, art objects, animals, and property can reflect your character’s financial well-being. Members of the peasantry trade in goods, bartering for what they need and paying taxes in grain and cheese.
+Wealth appears in many forms in a D&D world. Coins, gemstones, trade goods, art objects, animals, and property can reflect your character’s financial well-being. Members of the peasantry trade in goods, bartering for what they need and paying taxes in grain and cheese.
 
 Members of the nobility trade either in legal rights, such as the rights to a mine, a port, or farmland, or in gold bars, measuring gold by the pound rather than by the coin. Only merchants, adventurers, and those offering professional services for hire commonly deal in coins.
 
@@ -25,7 +24,6 @@ Members of the nobility trade either in legal rights, such as the rights to a mi
 | Wizard  | 4d4 × 10 gp |
 
 ## Coinage
-
 Common coins come in several different denominations based on the relative worth of the metal from which they are made. The three most common coins are the gold piece (gp), the silver piece (sp), and the copper piece (cp).
 
 With one gold piece, a character can buy a bedroll, 50 feet of good rope, or a goat. A skilled (but not exceptional) artisan can [[Resting Rules#Practicing a Profession|earn 1 gp per day]]. The gold piece is the standard unit of measure for wealth, even if the coin itself is not commonly used. When merchants discuss deals that involve goods or services worth hundreds or thousands of gold pieces, the transactions don't usually involve the exchange of individual coins. Rather, the gold piece is a standard measure of value, and the actual exchange is in gold bars, letters of credit, or valuable goods.
@@ -49,21 +47,16 @@ A standard coin weighs about a third of an ounce, so fifty coins weigh a pound.
 |Platinum (pp)|1,000|100|20|10|1|
 
 # Selling Treasure
-
 Opportunities abound to find treasure, equipment, weapons, armor, and more in the dungeons you explore. Normally, you can sell your treasures and trinkets when you return to a town or other settlement, provided that you can find buyers and merchants interested in your loot.
 
 ## Arms, Armor, and Other Equipment
-
 As a general rule, undamaged weapons, armor, and other equipment fetch half their cost when sold in a market. Weapons and armor used by monsters are rarely in good enough condition to sell.
 
 ## Magic Items
-
 Selling magic items is problematic. Finding someone to buy a potion or a scroll isn't too hard, but other items are out of the realm of most but the wealthiest nobles. Likewise, aside from a few common magic items, you won't normally come across magic items or spells to purchase. The value of magic is far beyond simple gold and should always be treated as such.
 
 ## Gems, Jewelry, and Art Objects
-
 These items retain their full value in the marketplace, and you can either trade them in for coin or use them as currency for other transactions. For exceptionally valuable treasures, the DM might require you to find a buyer in a large town or larger community first.
 
 ## Trade Goods and Other
-
 On the borderlands, many people conduct transactions through barter. Like gems and art objects, trade goods--bars of iron, bags of salt, livestock, and so on--retain their full value in the market and can be used as currency.

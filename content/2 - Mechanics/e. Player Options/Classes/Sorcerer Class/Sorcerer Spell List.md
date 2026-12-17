@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/e. Player Options/Classes/Sorcerer Class/Sorcerer Spell List.md
+permalink: /2 - Mechanics/e. Player Options/Classes/Sorcerer Class/Sorcerer Spell List
 created: 2025-12-03T00:52:03.395Z
 modified: 2026-09-02T13:38:55.668Z
 published: 2026-09-02T13:38:55.668Z
@@ -10,7 +10,6 @@ tags:
 ---
 
 # Sorcerer Spells
-
 ## Sorcerer Cantrips
 
 | Spell Name                                      | School            | Casting Time | Range                 | Duration                      | Components |
@@ -45,9 +44,7 @@ tags:
 | [[Spells#Sword Burst\|Sword Burst]]             | _Conjuration_     | 1 Action     | Self (5-foot radius)  | Instantaneous                 | V          |
 | [[Spells#Thunderclap\|Thunderclap]]             | _Evocation_       | 1 Action     | Self (5-foot radius)  | Instantaneous                 | S          |
 | [[Spells#True Strike\|True Strike]]             | _Divination_      | 1 Action     | 30 feet               | Concentration up to 1 round   | S          |
-
 ## 1st Level Sorcerer Spells
-
 | Spell Name                                              | School            | Casting Time   | Range                 | Duration                        | Components |
 | ------------------------------------------------------- | ----------------- | -------------- | --------------------- | ------------------------------- | ---------- |
 | [[Spells#Absorb Elements\|Absorb Elements]]             | _Abjuration_      | 1 Reaction     | Self                  | 1 round                         | S          |
@@ -82,9 +79,7 @@ tags:
 | [[Spells#Tasha's Caustic Brew\|Tasha's Caustic Brew]]   | _Evocation_       | 1 Action       | Self (30-foot line)   | Concentration, up to 1 minute   | V, S, M    |
 | [[Spells#Thunderwave\|Thunderwave]]                     | _Evocation_       | 1 Action       | Self (15-foot cube)   | Instantaneous                   | V, S       |
 | [[Spells#Witch Bolt\|Witch Bolt]]                       | _Evocation_       | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
-
 ## 2nd Level Sorcerer Spells
-
 | Spell Name                                                          | School          | Casting Time   | Range               | Duration                        | Components |
 | ------------------------------------------------------------------- | --------------- | -------------- | ------------------- | ------------------------------- | ---------- |
 | [[Spells#Aganazzar's Scorcher\|Aganazzar's Scorcher]]               | _Evocation_     | 1 Action       | 30 Feet             | Instantaneous                   | V, S, M    |
@@ -134,9 +129,7 @@ tags:
 | [[Spells#Warp Sense\|Warp Sense]]                                   | _Divination_    | 1 Action       | Self                | Concentration, up to 1 minute   | V, S, M    |
 | [[Spells#Web\|Web]]                                                 | _Conjuration_   | 1 Action       | 60 feet             | Concentration, up to 1 hour     | V, S, M    |
 | [[Spells#Wither and Bloom\|Wither and Bloom]]                       | _Necromancy_    | 1 Action       | 60 feet             | Instantaneous                   | V, S, M    |
-
 ## 3rd Level Sorcerer Spells
-
 | Spell Name                                                                                    | School          | Casting Time   | Range                | Duration                        | Components |
 | --------------------------------------------------------------------------------------------- | --------------- | -------------- | -------------------- | ------------------------------- | ---------- |
 | [Antagonize](https://dnd5e.wikidot.com/spell:antagonize)                                      | _Enchantment_   | 1 Action       | 30 feet              | Instantaneous                   | V, S, M    |
@@ -181,9 +174,7 @@ tags:
 | [Wall of Water](https://dnd5e.wikidot.com/spell:wall-of-water)                                | _Evocation_     | 1 Action       | 60 feet              | Concentration, up to 10 minutes | V, S, M    |
 | [Water Breathing](https://dnd5e.wikidot.com/spell:water-breathing)                            | _Transmutation_ | 1 Action _R_   | 30 feet              | 24 hours                        | V, S, M    |
 | [Water Walk](https://dnd5e.wikidot.com/spell:water-walk)                                      | _Transmutation_ | 1 Action _R_   | 30 feet              | 1 hour                          | V, S, M    |
-
 ## 4th Level Sorcerer Spells
-
 | Spell Name                                                                                    | School            | Casting Time | Range    | Duration                        | Components |
 | --------------------------------------------------------------------------------------------- | ----------------- | ------------ | -------- | ------------------------------- | ---------- |
 | [Banishment](https://dnd5e.wikidot.com/spell:banishment)                                      | _Abjuration_      | 1 Action     | 60 feet  | Concentration, up to 1 minutes  | V, S, M    |
@@ -213,9 +204,7 @@ tags:
 | [Vitriolic Sphere](https://dnd5e.wikidot.com/spell:vitriolic-sphere)                          | _Evocation_       | 1 Action     | 150 feet | Instantaneous                   | V, S, M    |
 | [Wall of Fire](https://dnd5e.wikidot.com/spell:wall-of-fire)                                  | _Evocation_       | 1 Action     | 120 feet | Concentration, up to 1 minute   | V, S, M    |
 | [Watery Sphere](https://dnd5e.wikidot.com/spell:watery-sphere)                                | _Conjuration_     | 1 Action     | 90 feet  | Concentration, up to 1 minute   | V, S, M    |
-
 ## 5th Level Sorcerer Spells
-
 | Spell Name                                                                               | School            | Casting Time   | Range               | Duration                        | Components |
 | ---------------------------------------------------------------------------------------- | ----------------- | -------------- | ------------------- | ------------------------------- | ---------- |
 | [Animate Objects](https://dnd5e.wikidot.com/spell:animate-objects)                       | _Transmutation_   | 1 Action       | 120 feet            | Concentration, up to 1 minute   | V, S       |
@@ -242,9 +231,7 @@ tags:
 | [Teleportation Circle](https://dnd5e.wikidot.com/spell:teleportation-circle)             | _Conjuration_     | 1 Minute       | 10 feet             | 1 round                         | V, M       |
 | [Wall of Light](https://dnd5e.wikidot.com/spell:wall-of-light)                           | _Evocation_       | 1 Action       | 120 feet            | Concentration, up to 10 minutes | V, S, M    |
 | [Wall of Stone](https://dnd5e.wikidot.com/spell:wall-of-stone)                           | _Evocation_       | 1 Action       | 120 feet            | Concentration, up to 10 minutes | V, S, M    |
-
 ## 6th Level Sorcerer Spells
-
 | Spell Name                                                                                   | School          | Casting Time   | Range                 | Duration                        | Components |
 | -------------------------------------------------------------------------------------------- | --------------- | -------------- | --------------------- | ------------------------------- | ---------- |
 | [Arcane Gate](https://dnd5e.wikidot.com/spell:arcane-gate)                                   | _Conjuration_   | 1 Action       | 500 feet              | Concentration, up to 10 minutes | V, S       |
@@ -270,9 +257,7 @@ tags:
 | [Sunbeam](https://dnd5e.wikidot.com/spell:sunbeam)                                           | _Evocation_     | 1 Action       | Self (60-foot line)   | Concentration, up to 1 minute   | V, S, M    |
 | [Tasha's Otherworldly Guise](https://dnd5e.wikidot.com/spell:tashas-otherworldly-guise)      | _Transmutation_ | 1 Bonus Action | Self                  | Concentration, up to 1 minute   | V, S, M    |
 | [True Seeing](https://dnd5e.wikidot.com/spell:true-seeing)                                   | _Divination_    | 1 Action       | Touch                 | 1 hour                          | V, S, M    |
-
 ## 7th Level Sorcerer Spells
-
 | Spell Name                                                                                 | School          | Casting Time   | Range               | Duration                      | Components |
 | ------------------------------------------------------------------------------------------ | --------------- | -------------- | ------------------- | ----------------------------- | ---------- |
 | [Conjure Hezrou (UA)](https://dnd5e.wikidot.com/spell:conjure-hezrou)                      | _Conjuration_   | 1 Action       | 60 feet             | Concentration, up to 1 hour   | V, S, M    |
@@ -289,9 +274,7 @@ tags:
 | [Prismatic Spray](https://dnd5e.wikidot.com/spell:prismatic-spray)                         | _Evocation_     | 1 Action       | Self (60-foot cone) | Instantaneous                 | V, S       |
 | [Reverse Gravity](https://dnd5e.wikidot.com/spell:reverse-gravity)                         | _Transmutation_ | 1 Action       | 100 feet            | Concentration, up to 1 minute | V, S, M    |
 | [Teleport](https://dnd5e.wikidot.com/spell:teleport)                                       | _Conjuration_   | 1 Action       | 10 feet             | Instantaneous                 | V          |
-
 ## 8th Level Sorcerer Spells
-
 | Spell Name                                                                                | School        | Casting Time | Range    | Duration                      | Components |
 | ----------------------------------------------------------------------------------------- | ------------- | ------------ | -------- | ----------------------------- | ---------- |
 | [Abi-Dalzim's Horrid Wilting](https://dnd5e.wikidot.com/spell:abi-dalzims-horrid-wilting) | _Necromancy_  | 1 Action     | 150 feet | Instantaneous                 | V, S, M    |
@@ -301,9 +284,7 @@ tags:
 | [Incendiary Cloud](https://dnd5e.wikidot.com/spell:incendiary-cloud)                      | _Conjuration_ | 1 Action     | 150 feet | Concentration, up to 1 minute | V, S       |
 | [Power Word: Stun](https://dnd5e.wikidot.com/spell:power-word-stun)                       | _Enchantment_ | 1 Action     | 60 feet  | Instantaneous                 | V, S       |
 | [Sunburst](https://dnd5e.wikidot.com/spell:sunburst)                                      | _Evocation_   | 1 Action     | 150 feet | Instantaneous                 | V, S, M    |
-
 ## 9th Level Sorcerer Spells
-
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |---|---|---|---|---|---|
 |[Blade of Disaster](https://dnd5e.wikidot.com/spell:blade-of-disaster)|_Conjuration_|1 Bonus Action|60 feet|Concentration, up to 1 minute|V, S|

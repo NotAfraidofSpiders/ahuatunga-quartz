@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /2 - Mechanics/c. Items/Equipment/Weapons.md
+permalink: /2 - Mechanics/c. Items/Equipment/Weapons
 created: 2025-12-05T22:21:46.943Z
 modified: 2026-05-03T07:21:54.612Z
 published: 2026-05-03T07:21:54.612Z
@@ -10,588 +10,506 @@ tags:
 ---
 
 # Weapons
-
 ## Simple Melee Weapons
-
 ### Club
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - None
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Light|Light]]
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Dagger
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - None
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]], [[Weapon Rules#Light|Light]], [[Weapon Rules#Range|Range]], [[Weapon Rules#Thrown|Thrown]], [[Martial Revisions#Daggers|Homebrew Special]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 1 lb.
 
 ### Greatclub
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - None
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 10 lb.
 
 ### Handaxe
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Light|Light]], [[Weapon Rules#Thrown|Thrown]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 2 lb.
-
 ### Javelin
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - None
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Thrown|Thrown]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Light Hammer
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Light|Light]], [[Weapon Rules#Thrown|thrown]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Mace
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Weight:**
+**Weight:**
 - 4 lb.
 
 ### Quarterstaff
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Versatile|Versatile]]
-  **Weight:**
+**Weight:**
 - 4 lb.
 
 ### Sickle
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Light|Light]]
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Spear
-
-_melee weapon (simple)_
+*melee weapon (simple)*
 **Damage:**
-
 - 1d6 (1d8)
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Thrown|Thrown]], [[Weapon Rules#Versatile| Versatile]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 3 lb.
 
 ## Simple Ranged Weapons
 
 ### Light Crossbow
-
-_ranged weapon (simple)_
+*ranged weapon (simple)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - Piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Loading|Loading]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Range:**
+**Range:**
 - 80/320
-  **Weight:**
+**Weight:**
 - 5 lb.
 
 ### Dart
-
-_ranged weapon (simple)_
+*ranged weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - Piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]], [[Weapon Rules#Thrown|Thrown]]
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 1/4 lb.
 
 ### Shortbow
-
-_ranged weapon (simple)_
+*ranged weapon (simple)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Range:**
+**Range:**
 - 80/320
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Sling
-
-_ranged weapon (simple)_
+*ranged weapon (simple)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]]
-  **Range:**
+**Range:**
 - 30/120
-  **Weight:**
+**Weight:**
 - none
 
 ## Martial Melee Weapons
-
 ### Battleaxe
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8 (1d10)
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - Versatile
-  **Weight:**
+**Weight:**
 - 4 lb.
 
 ### Flail
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Weight:**
+**Weight:**
 - 2 lb
 
 ### Glaive
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d10
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Reach|Reach]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 6 lb.
 
 ### Greataxe
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d12
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 7 lb.
 
 ### Greatsword
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 2d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 6 lb.
 
 ### Halberd
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d10
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Reach|Reach]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 6 lb.
 
 ### Lance
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d12
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Reach|Reach]], [[Weapon Rules#Special|Special]]
-  **Weight:**
+**Weight:**
 - 6 lb.
-
 ---
-
 You have [[Ability Scores#Advantage and Disadvantage|disadvantage]] when you use a lance to attack a target within 5 feet of you. Also, a lance requires two hands to wield when you aren't mounted.
 
 ### Longsword
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8 (1d10)
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Versatile|Versatile]]
-  **Weight:**
+**Weight:**
 - 3 lb.
 
 ### Maul
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 2d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 10 lb.
 
 ### Morningstar
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Weight:**
+**Weight:**
 - 4 lb.
 
 ### Pike
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d10
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Reach|Reach]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Weight:**
+**Weight:**
 - 18 lb.
 
 ### Rapier
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]]
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Scimitar
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]], [[Weapon Rules#Light|Light]]
-  **Weight:**
+**Weight:**
 - 3 lb.
 
 ### Shortsword
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]], [[Weapon Rules#Light|Light]]
-  **Weight:**
+**Weight:**
 - 2 lb.
-
 ### Trident
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d6 (1d8)
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - Thrown, Versatile
-  **Range:**
+**Range:**
 - 20/60
-  **Weight:**
+**Weight:**
 - 4 lb.
 
 ### War Pick
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Warhammer
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Bludgeoning Damage|Bludgeoning]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - Versatile
-  **Weight:**
+**Weight:**
 - 2 lb.
 
 ### Whip
-
-_melee weapon (martial)_
+*melee weapon (martial)*
 **Damage:**
-
 - 1d4
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Slashing Damage|Slashing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Finesse|Finesse]], [[Weapon Rules#Reach|Reach]]
-  **Weight:**
-- 3 lb.
+**Weight:**
+- 3 lb. 
 
 ## Martial Ranged Weapons
-
 ### Blowgun
-
-_ranged weapon (martial)_
+*ranged weapon (martial)*
 **Damage:**
-
 - 1
-  **Damage Type:**
+**Damage Type:**
 - [[Martial Revisions#Piercing Damage|Piercing]]
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Loading|Loading]]|
-  **Range:**
+**Range:**
 - 25/100
-  **Weight:**
+**Weight:**
 - 1 lb.
 
 ### Hand Crossbow
-
-_ranged weapon (martial)_
+*ranged weapon (martial)*
 **Damage:**
-
 - 1d6
-  **Damage Type:**
+**Damage Type:**
 - Piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Light|Light]], [[Weapon Rules#Loading|Loading]]
-  **Range:**
+**Range:**
 - 30/120
-  **Weight:**
+**Weight:**
 - 3 lb.
 
 ### Heavy Crossbow
-
-_ranged weapon (martial)_
+*ranged weapon (martial)*
 **Damage:**
-
 - 1d10
-  **Damage Type:**
+**Damage Type:**
 - piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Loading|Loading]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Range:**
+**Range:**
 - 100/400
-  **Weight:**
+**Weight:**
 - 18 lb.
 
 ### Longbow
-
-_ranged weapon (martial)_
+*ranged weapon (martial)*
 **Damage:**
-
 - 1d8
-  **Damage Type:**
+**Damage Type:**
 - Piercing
-  **Item Rarity:**
+**Item Rarity:**
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Ammunition|Ammunition]], [[Weapon Rules#Heavy|Heavy]], [[Weapon Rules#Two-Handed|Two-Handed]]
-  **Range:**
+**Range:**
 - 150/600
-  **Weight:**
+**Weight:**
 - 2 lb
 
 ### Net
-
-_ranged weapon (martial)_
+*ranged weapon (martial)*
 **Item Rarity:**
-
 - none
-  **Properties:**
+**Properties:**
 - [[Weapon Rules#Special|Special]], [[Weapon Rules#Thrown|Thrown]]
-  **Range:**
+**Range:**
 - 5/15
-  **Weight:**
+**Weight:**
 - 3 lb.
