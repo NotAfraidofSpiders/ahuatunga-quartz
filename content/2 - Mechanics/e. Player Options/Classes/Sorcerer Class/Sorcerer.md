@@ -2,8 +2,8 @@
 publish: true
 permalink: /2 - Mechanics/e. Player Options/Classes/Sorcerer Class/Sorcerer
 created: 2025-09-22T00:25:19.471Z
-modified: 2026-09-01T23:20:48.206Z
-published: 2026-09-01T23:20:48.206Z
+modified: 2026-12-24T19:17:44.838Z
+published: 2026-12-24T19:17:44.838Z
 tags:
   - PlayerOption
   - Class
